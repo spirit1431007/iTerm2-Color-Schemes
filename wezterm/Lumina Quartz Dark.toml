@@ -1,0 +1,12 @@
+# Lumina Quartz Dark
+[colors]
+foreground = "#ccd0d3"
+background = "#161719"
+cursor_bg = "#ccd0d3"
+cursor_border = "#ccd0d3"
+cursor_fg = "#161719"
+selection_bg = "#44474a"
+selection_fg = "#ccd0d3"
+
+ansi = ["#1a1c1e","#c57c74","#9dd7b7","#dfcfb0","#b6ceed","#e4bddf","#a8d5db","#acb0b3"]
+brights = ["#868b90","#d59a93","#c2edd5","#ffe5b1","#d6e8ff","#ffd7fa","#c1eff6","#ccd0d3"]

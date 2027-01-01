@@ -1,0 +1,12 @@
+# Vercel
+[colors]
+foreground = "#ededed"
+background = "#000000"
+cursor_bg = "#ededed"
+cursor_border = "#ededed"
+cursor_fg = "#000000"
+selection_bg = "#2e2e2e"
+selection_fg = "#ededed"
+
+ansi = ["#1a1a1a","#e5484d","#63c174","#f1a10d","#52a9ff","#bf7af0","#0ac5b3","#a0a0a0"]
+brights = ["#8f8f8f","#fe7573","#83e293","#ffc983","#97c9fe","#d7a4ff","#4be6d3","#ffffff"]

@@ -1,0 +1,43 @@
+!
+! Lumina Dusk Light
+!
+*.foreground:  #2e2945
+*.background:  #f6f3fe
+*.cursorColor: #2e2945
+!
+! Black
+*.color0:      #2e2945
+*.color8:      #69637b
+!
+! Red
+*.color1:      #872423
+*.color9:      #622320
+!
+! Green
+*.color2:      #357545
+*.color10:     #216033
+!
+! Yellow
+*.color3:      #9e611b
+*.color11:     #854e07
+!
+! Blue
+*.color4:      #3163ad
+*.color12:     #2b5088
+!
+! Magenta
+*.color5:      #874d82
+*.color13:     #713a6c
+!
+! Cyan
+*.color6:      #007185
+*.color14:     #005b6c
+!
+! White
+*.color7:      #706b8b
+*.color15:     #8e8aac
+!
+! Bold, Italic, Underline
+*.colorBD:     #2e2945
+!*.colorIT:
+!*.colorUL:

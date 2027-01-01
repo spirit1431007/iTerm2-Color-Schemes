@@ -1,0 +1,43 @@
+!
+! Lumina Dusk Dark
+!
+*.foreground:  #e0dcea
+*.background:  #1a1825
+*.cursorColor: #e0dcea
+!
+! Black
+*.color0:      #1f1c2b
+*.color8:      #8a8499
+!
+! Red
+*.color1:      #d0746c
+*.color9:      #de958d
+!
+! Green
+*.color2:      #a0d1a9
+*.color10:     #b9ecc2
+!
+! Yellow
+*.color3:      #efcb7b
+*.color11:     #ffe5ad
+!
+! Blue
+*.color4:      #9bbef2
+*.color12:     #bdd8ff
+!
+! Magenta
+*.color5:      #e1b0dc
+*.color13:     #fcc9f7
+!
+! Cyan
+*.color6:      #90cfd7
+*.color14:     #a9e9f2
+!
+! White
+*.color7:      #c0bcc9
+*.color15:     #e0dcea
+!
+! Bold, Italic, Underline
+*.colorBD:     #e0dcea
+!*.colorIT:
+!*.colorUL:

@@ -1,0 +1,43 @@
+!
+! Lumina Olive Dark
+!
+*.foreground:  #e1dfce
+*.background:  #1a1b0c
+*.cursorColor: #e1dfce
+!
+! Black
+*.color0:      #1f200f
+*.color8:      #8c8c76
+!
+! Red
+*.color1:      #d3726a
+*.color9:      #e0938c
+!
+! Green
+*.color2:      #b5d5c6
+*.color10:     #b5f7da
+!
+! Yellow
+*.color3:      #ebc27c
+*.color11:     #ffdea7
+!
+! Blue
+*.color4:      #a2c4f0
+*.color12:     #c4ddff
+!
+! Magenta
+*.color5:      #d5a2d0
+*.color13:     #f0bbeb
+!
+! Cyan
+*.color6:      #8bcfd7
+*.color14:     #a3e9f2
+!
+! White
+*.color7:      #c1bfae
+*.color15:     #e1dfce
+!
+! Bold, Italic, Underline
+*.colorBD:     #e1dfce
+!*.colorIT:
+!*.colorUL:

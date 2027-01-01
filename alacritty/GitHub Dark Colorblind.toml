@@ -1,0 +1,33 @@
+# Colors (GitHub Dark Colorblind)
+
+[colors.bright]
+black = '#656c76'
+blue = '#79c0ff'
+cyan = '#56d4dd'
+green = '#79c0ff'
+magenta = '#d2a8ff'
+red = '#ffa657'
+white = '#ffffff'
+yellow = '#e3b341'
+
+[colors.cursor]
+cursor = '#58a6ff'
+text = '#98e6ff'
+
+[colors.normal]
+black = '#2f3742'
+blue = '#58a6ff'
+cyan = '#39c5cf'
+green = '#58a6ff'
+magenta = '#be8fff'
+red = '#f0883e'
+white = '#f0f6fc'
+yellow = '#d29922'
+
+[colors.primary]
+background = '#0d1117'
+foreground = '#f0f6fc'
+
+[colors.selection]
+background = '#f0f6fc'
+text = '#0d1117'

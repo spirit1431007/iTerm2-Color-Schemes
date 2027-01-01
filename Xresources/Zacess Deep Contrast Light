@@ -1,0 +1,43 @@
+!
+! Zacess Deep Contrast Light
+!
+*.foreground:  #000000
+*.background:  #ffffff
+*.cursorColor: #000000
+!
+! Black
+*.color0:      #000000
+*.color8:      #404040
+!
+! Red
+*.color1:      #960101
+*.color9:      #a13102
+!
+! Green
+*.color2:      #005519
+*.color10:     #04653a
+!
+! Yellow
+*.color3:      #6d3d00
+*.color11:     #6b5503
+!
+! Blue
+*.color4:      #0030cf
+*.color12:     #0d00ff
+!
+! Magenta
+*.color5:      #840284
+*.color13:     #a90276
+!
+! Cyan
+*.color6:      #025058
+*.color14:     #015b94
+!
+! White
+*.color7:      #595959
+*.color15:     #000000
+!
+! Bold, Italic, Underline
+*.colorBD:     #000000
+!*.colorIT:
+!*.colorUL:

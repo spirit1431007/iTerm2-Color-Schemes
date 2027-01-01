@@ -1,0 +1,41 @@
+(
+    name: "Lumina Quartz Light",
+    foreground: "#30353b",
+    background: "#f5f7fa",
+    cursor: "#30353b",
+    bright_foreground: "#30353b",
+    dim_foreground: "#656b72",
+
+    normal: (
+        black: "#30353b",
+        red: "#7d2b28",
+        green: "#217550",
+        yellow: "#9a642c",
+        blue: "#446894",
+        magenta: "#82527e",
+        cyan: "#007092",
+        white: "#6b7177"
+    ),
+
+    bright: (
+        black: "#656b72",
+        red: "#5a2522",
+        green: "#215e41",
+        yellow: "#82511c",
+        blue: "#31547e",
+        magenta: "#6c3f69",
+        cyan: "#115a74",
+        white: "#8a9097"
+    ),
+
+    dim: (
+        black: "#30353b",
+        red: "#7d2b28",
+        green: "#217550",
+        yellow: "#9a642c",
+        blue: "#446894",
+        magenta: "#82527e",
+        cyan: "#007092",
+        white: "#6b7177"
+    ),
+)

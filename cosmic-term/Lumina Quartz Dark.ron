@@ -1,0 +1,41 @@
+(
+    name: "Lumina Quartz Dark",
+    foreground: "#ccd0d3",
+    background: "#161719",
+    cursor: "#ccd0d3",
+    bright_foreground: "#ccd0d3",
+    dim_foreground: "#868b90",
+
+    normal: (
+        black: "#1a1c1e",
+        red: "#c57c74",
+        green: "#9dd7b7",
+        yellow: "#dfcfb0",
+        blue: "#b6ceed",
+        magenta: "#e4bddf",
+        cyan: "#a8d5db",
+        white: "#acb0b3"
+    ),
+
+    bright: (
+        black: "#868b90",
+        red: "#d59a93",
+        green: "#c2edd5",
+        yellow: "#ffe5b1",
+        blue: "#d6e8ff",
+        magenta: "#ffd7fa",
+        cyan: "#c1eff6",
+        white: "#ccd0d3"
+    ),
+
+    dim: (
+        black: "#1a1c1e",
+        red: "#c57c74",
+        green: "#9dd7b7",
+        yellow: "#dfcfb0",
+        blue: "#b6ceed",
+        magenta: "#e4bddf",
+        cyan: "#a8d5db",
+        white: "#acb0b3"
+    ),
+)

@@ -1,0 +1,12 @@
+# Lumina Nebula Dark
+[colors]
+foreground = "#dde1ec"
+background = "#161826"
+cursor_bg = "#dde1ec"
+cursor_border = "#dde1ec"
+cursor_fg = "#161826"
+selection_bg = "#393856"
+selection_fg = "#dde1ec"
+
+ansi = ["#1a1c2c","#d57068","#8fdcba","#f3c085","#c6d6e8","#e5aedf","#88d2da","#bdc1cb"]
+brights = ["#838ba5","#e2928a","#b0f5d5","#ffdfba","#d8eaff","#ffc8f9","#a1ecf5","#dde1ec"]

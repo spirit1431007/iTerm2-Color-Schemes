@@ -1,0 +1,43 @@
+!
+! Lumina Lagoon Dark
+!
+*.foreground:  #d7e6e7
+*.background:  #042930
+*.cursorColor: #d7e6e7
+!
+! Black
+*.color0:      #042e36
+*.color8:      #7d9ba2
+!
+! Red
+*.color1:      #d3726a
+*.color9:      #e0938c
+!
+! Green
+*.color2:      #9fd4a9
+*.color10:     #b8efc2
+!
+! Yellow
+*.color3:      #e7cf94
+*.color11:     #ffe6a7
+!
+! Blue
+*.color4:      #8ec3f9
+*.color12:     #badcff
+!
+! Magenta
+*.color5:      #e5b0df
+*.color13:     #ffcaf9
+!
+! Cyan
+*.color6:      #5ad3d6
+*.color14:     #9fe6e8
+!
+! White
+*.color7:      #b7c5c6
+*.color15:     #d7e6e7
+!
+! Bold, Italic, Underline
+*.colorBD:     #d7e6e7
+!*.colorIT:
+!*.colorUL:

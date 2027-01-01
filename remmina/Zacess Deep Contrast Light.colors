@@ -1,0 +1,26 @@
+[ssh_colors]
+background = #ffffff
+cursor = #000000
+cursor_foreground = #ffffff
+foreground = #000000
+highlight = #990098
+highlight_foreground = #ffffff
+color0 = #000000
+color1 = #960101
+color2 = #005519
+color3 = #6d3d00
+color4 = #0030cf
+color5 = #840284
+color6 = #025058
+color7 = #595959
+color8 = #404040
+color9 = #a13102
+color10 = #04653a
+color11 = #6b5503
+color12 = #0d00ff
+color13 = #a90276
+color14 = #015b94
+color15 = #000000
+colorBD = #000000
+colorIT =
+colorUL =

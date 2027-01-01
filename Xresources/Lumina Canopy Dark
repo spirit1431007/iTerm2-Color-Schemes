@@ -1,0 +1,43 @@
+!
+! Lumina Canopy Dark
+!
+*.foreground:  #d8e3d6
+*.background:  #0c1b10
+*.cursorColor: #d8e3d6
+!
+! Black
+*.color0:      #0f2014
+*.color8:      #7c917e
+!
+! Red
+*.color1:      #d57068
+*.color9:      #e1928b
+!
+! Green
+*.color2:      #99d0a4
+*.color10:     #b2ebbd
+!
+! Yellow
+*.color3:      #d1cca8
+*.color11:     #f4e792
+!
+! Blue
+*.color4:      #9acaf1
+*.color12:     #c0e3ff
+!
+! Magenta
+*.color5:      #e2acdd
+*.color13:     #fdc5f8
+!
+! Cyan
+*.color6:      #86cfd7
+*.color14:     #9fe9f1
+!
+! White
+*.color7:      #b8c3b6
+*.color15:     #d8e3d6
+!
+! Bold, Italic, Underline
+*.colorBD:     #d8e3d6
+!*.colorIT:
+!*.colorUL:

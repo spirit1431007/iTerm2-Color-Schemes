@@ -1,0 +1,43 @@
+!
+! Lumina Espresso Dark
+!
+*.foreground:  #e5dfd6
+*.background:  #1e150e
+*.cursorColor: #e5dfd6
+!
+! Black
+*.color0:      #231911
+*.color8:      #938a81
+!
+! Red
+*.color1:      #cd766e
+*.color9:      #db968f
+!
+! Green
+*.color2:      #95d3b1
+*.color10:     #b5ebcd
+!
+! Yellow
+*.color3:      #efca86
+*.color11:     #ffe4b4
+!
+! Blue
+*.color4:      #96bfe9
+*.color12:     #b5d8fd
+!
+! Magenta
+*.color5:      #dbadd6
+*.color13:     #f6c6f1
+!
+! Cyan
+*.color6:      #90cad1
+*.color14:     #a9e4ec
+!
+! White
+*.color7:      #c5bfb6
+*.color15:     #e5dfd6
+!
+! Bold, Italic, Underline
+*.colorBD:     #e5dfd6
+!*.colorIT:
+!*.colorUL:

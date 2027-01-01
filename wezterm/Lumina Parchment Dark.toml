@@ -1,0 +1,12 @@
+# Lumina Parchment Dark
+[colors]
+foreground = "#efe5d0"
+background = "#2a2116"
+cursor_bg = "#efe5d0"
+cursor_border = "#efe5d0"
+cursor_fg = "#2a2116"
+selection_bg = "#54452a"
+selection_fg = "#efe5d0"
+
+ansi = ["#302619","#d47169","#92d3b9","#e0ba6a","#97bdf4","#d4a3dc","#85cbd3","#cec4b0"]
+brights = ["#9f9180","#e1938b","#aaeed2","#fad484","#bbd7ff","#ecbef3","#9ee5ee","#efe5d0"]

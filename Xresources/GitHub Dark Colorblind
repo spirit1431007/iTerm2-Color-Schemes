@@ -1,0 +1,43 @@
+!
+! GitHub Dark Colorblind
+!
+*.foreground:  #f0f6fc
+*.background:  #0d1117
+*.cursorColor: #58a6ff
+!
+! Black
+*.color0:      #2f3742
+*.color8:      #656c76
+!
+! Red
+*.color1:      #f0883e
+*.color9:      #ffa657
+!
+! Green
+*.color2:      #58a6ff
+*.color10:     #79c0ff
+!
+! Yellow
+*.color3:      #d29922
+*.color11:     #e3b341
+!
+! Blue
+*.color4:      #58a6ff
+*.color12:     #79c0ff
+!
+! Magenta
+*.color5:      #be8fff
+*.color13:     #d2a8ff
+!
+! Cyan
+*.color6:      #39c5cf
+*.color14:     #56d4dd
+!
+! White
+*.color7:      #f0f6fc
+*.color15:     #ffffff
+!
+! Bold, Italic, Underline
+*.colorBD:     #f0f6fc
+!*.colorIT:
+!*.colorUL:

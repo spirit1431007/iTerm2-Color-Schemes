@@ -1,0 +1,12 @@
+# Zacess Deep Contrast Light
+[colors]
+foreground = "#000000"
+background = "#ffffff"
+cursor_bg = "#000000"
+cursor_border = "#000000"
+cursor_fg = "#ffffff"
+selection_bg = "#990098"
+selection_fg = "#ffffff"
+
+ansi = ["#000000","#960101","#005519","#6d3d00","#0030cf","#840284","#025058","#595959"]
+brights = ["#404040","#a13102","#04653a","#6b5503","#0d00ff","#a90276","#015b94","#000000"]

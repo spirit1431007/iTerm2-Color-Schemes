@@ -1,0 +1,33 @@
+# Colors (Zacess High Contrast Light)
+
+[colors.bright]
+black = '#333333'
+blue = '#0153b7'
+cyan = '#036262'
+green = '#00661a'
+magenta = '#9f0398'
+red = '#b30201'
+white = '#000000'
+yellow = '#775001'
+
+[colors.cursor]
+cursor = '#000000'
+text = '#ffffff'
+
+[colors.normal]
+black = '#000000'
+blue = '#0142a4'
+cyan = '#035251'
+green = '#015518'
+magenta = '#84007e'
+red = '#960101'
+white = '#3d3d3d'
+yellow = '#634200'
+
+[colors.primary]
+background = '#ffffff'
+foreground = '#000000'
+
+[colors.selection]
+background = '#015f5e'
+text = '#ffffff'

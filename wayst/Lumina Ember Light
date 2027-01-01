@@ -1,0 +1,23 @@
+bg-color = "#f9f4ea"
+fg-color = "#372b1e"
+
+color-0 = "#372b1e"
+color-1 = "#811d1d"
+color-2 = "#437329"
+color-3 = "#a06116"
+color-4 = "#256b99"
+color-5 = "#96437b"
+color-6 = "#007285"
+color-7 = "#7a6c5e"
+color-8 = "#716657"
+color-9 = "#5c1d1b"
+color-10 = "#355d20"
+color-11 = "#874e01"
+color-12 = "#005785"
+color-13 = "#783763"
+color-14 = "#005c6c"
+color-15 = "#9a8b7c"
+
+highlight-bg-color = "#e6bba2"
+highlight-fg-color = "#372b1e"
+

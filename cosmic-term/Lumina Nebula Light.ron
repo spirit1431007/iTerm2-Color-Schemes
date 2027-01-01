@@ -1,0 +1,41 @@
+(
+    name: "Lumina Nebula Light",
+    foreground: "#2d2c46",
+    background: "#f8f4ff",
+    cursor: "#2d2c46",
+    bright_foreground: "#2d2c46",
+    dim_foreground: "#676680",
+
+    normal: (
+        black: "#2d2c46",
+        red: "#932222",
+        green: "#007650",
+        yellow: "#955b01",
+        blue: "#3f5777",
+        magenta: "#894884",
+        cyan: "#016e90",
+        white: "#6d6d8b"
+    ),
+
+    bright: (
+        black: "#676680",
+        red: "#6c2421",
+        green: "#005f40",
+        yellow: "#7a4a00",
+        blue: "#0e417f",
+        magenta: "#72356e",
+        cyan: "#005975",
+        white: "#8c8cab"
+    ),
+
+    dim: (
+        black: "#2d2c46",
+        red: "#932222",
+        green: "#007650",
+        yellow: "#955b01",
+        blue: "#3f5777",
+        magenta: "#894884",
+        cyan: "#016e90",
+        white: "#6d6d8b"
+    ),
+)

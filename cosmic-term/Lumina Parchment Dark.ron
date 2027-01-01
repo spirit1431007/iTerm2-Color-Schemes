@@ -1,0 +1,41 @@
+(
+    name: "Lumina Parchment Dark",
+    foreground: "#efe5d0",
+    background: "#2a2116",
+    cursor: "#efe5d0",
+    bright_foreground: "#efe5d0",
+    dim_foreground: "#9f9180",
+
+    normal: (
+        black: "#302619",
+        red: "#d47169",
+        green: "#92d3b9",
+        yellow: "#e0ba6a",
+        blue: "#97bdf4",
+        magenta: "#d4a3dc",
+        cyan: "#85cbd3",
+        white: "#cec4b0"
+    ),
+
+    bright: (
+        black: "#9f9180",
+        red: "#e1938b",
+        green: "#aaeed2",
+        yellow: "#fad484",
+        blue: "#bbd7ff",
+        magenta: "#ecbef3",
+        cyan: "#9ee5ee",
+        white: "#efe5d0"
+    ),
+
+    dim: (
+        black: "#302619",
+        red: "#d47169",
+        green: "#92d3b9",
+        yellow: "#e0ba6a",
+        blue: "#97bdf4",
+        magenta: "#d4a3dc",
+        cyan: "#85cbd3",
+        white: "#cec4b0"
+    ),
+)

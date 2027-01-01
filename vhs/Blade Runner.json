@@ -1,0 +1,23 @@
+{
+  "name": "Blade Runner",
+  "black": "#3b4658",
+  "red": "#f2245c",
+  "green": "#34ba9a",
+  "yellow": "#ffd088",
+  "blue": "#3878d0",
+  "purple": "#ff2870",
+  "cyan": "#1db6bd",
+  "white": "#e8eef5",
+  "brightBlack": "#606870",
+  "brightRed": "#ff876d",
+  "brightGreen": "#72e7cc",
+  "brightYellow": "#fef998",
+  "brightBlue": "#62c8ff",
+  "brightPurple": "#ff83a8",
+  "brightCyan": "#84f9fc",
+  "brightWhite": "#ffffff",
+  "background": "#141a28",
+  "foreground": "#e8eef5",
+  "cursor": "#ff2870",
+  "selection": "#1858a8"
+}

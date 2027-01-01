@@ -1,0 +1,43 @@
+!
+! Zacess High Contrast Light
+!
+*.foreground:  #000000
+*.background:  #ffffff
+*.cursorColor: #000000
+!
+! Black
+*.color0:      #000000
+*.color8:      #333333
+!
+! Red
+*.color1:      #960101
+*.color9:      #b30201
+!
+! Green
+*.color2:      #015518
+*.color10:     #00661a
+!
+! Yellow
+*.color3:      #634200
+*.color11:     #775001
+!
+! Blue
+*.color4:      #0142a4
+*.color12:     #0153b7
+!
+! Magenta
+*.color5:      #84007e
+*.color13:     #9f0398
+!
+! Cyan
+*.color6:      #035251
+*.color14:     #036262
+!
+! White
+*.color7:      #3d3d3d
+*.color15:     #000000
+!
+! Bold, Italic, Underline
+*.colorBD:     #000000
+!*.colorIT:
+!*.colorUL:

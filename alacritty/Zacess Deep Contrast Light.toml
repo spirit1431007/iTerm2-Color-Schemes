@@ -1,0 +1,33 @@
+# Colors (Zacess Deep Contrast Light)
+
+[colors.bright]
+black = '#404040'
+blue = '#0d00ff'
+cyan = '#015b94'
+green = '#04653a'
+magenta = '#a90276'
+red = '#a13102'
+white = '#000000'
+yellow = '#6b5503'
+
+[colors.cursor]
+cursor = '#000000'
+text = '#ffffff'
+
+[colors.normal]
+black = '#000000'
+blue = '#0030cf'
+cyan = '#025058'
+green = '#005519'
+magenta = '#840284'
+red = '#960101'
+white = '#595959'
+yellow = '#6d3d00'
+
+[colors.primary]
+background = '#ffffff'
+foreground = '#000000'
+
+[colors.selection]
+background = '#990098'
+text = '#ffffff'

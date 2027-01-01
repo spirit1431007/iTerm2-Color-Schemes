@@ -1,1675 +1,5423 @@
 
-# Screenshots
+## Screenshots
 
 The screenshots are categorized.
 
 - [Dark Themes](#darkthemes)
 - [Light Themes](#lightthemes)
 
-## Dark Themes<a name="darkthemes"><a/>
+### Dark Themes<a name="darkthemes"></a>
 
-`0x96f`
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-![image](0x96f.png)
+### 0x96f Darker
 
-`12-bit Rainbow`
+![Screenshot](/screenshots/0x96f-darker.png)
 
-![image](12-bit_rainbow.png)
+### 0x96f Lighter
 
-`3024 Night`
+![Screenshot](/screenshots/0x96f-lighter.png)
 
-![image](3024_night.png)
+### 0x96f
 
-`Aardvark Blue`
+![Screenshot](/screenshots/0x96f.png)
 
-![image](aardvark_blue.png)
+### 12-bit Rainbow
 
-`Abernathy`
+![Screenshot](/screenshots/12-bit-rainbow.png)
 
-![image](abernathy.png)
+### 13th Floor
 
-`Adventure`
+![Screenshot](/screenshots/13th-floor.png)
 
-![image](adventure.png)
+### 1K Confetti
 
-`AdventureTime`
+![Screenshot](/screenshots/1k-confetti.png)
 
-![image](adventure_time.png)
+### 3024 Night
 
-`Adwaita Dark`
+![Screenshot](/screenshots/3024-night.png)
 
-![image](adwaita_dark.png)
+### 5150 Mode
 
-`Afterglow`
+![Screenshot](/screenshots/5150-mode.png)
 
-![image](afterglow.png)
+### Aardvark Blue
 
-`AlienBlood`
+![Screenshot](/screenshots/aardvark-blue.png)
 
-![image](alien_blood.png)
+### Aardvark Ink
 
-`Andromeda`
+![Screenshot](/screenshots/aardvark-ink.png)
 
-![image](andromeda.png)
+### Abandoned
 
-`Apple Classic`
+![Screenshot](/screenshots/abandoned.png)
 
-![image](apple-classic.png)
+### Abernathy
 
-`Apple System Colors`
+![Screenshot](/screenshots/abernathy.png)
 
-![image](apple-system-colors.png)
+### Acid Lime
 
-`arcoiris`
+![Screenshot](/screenshots/acid-lime.png)
 
-![image](arcoiris.png)
+### Adobe Moon
 
-`Ardoise`
+![Screenshot](/screenshots/adobe-moon.png)
 
-![image](ardoise.png)
+### Adventure Time
 
-`Argonaut`
+![Screenshot](/screenshots/adventure-time.png)
 
-![image](argonaut.png)
+### Adventure
 
-`Arthur`
+![Screenshot](/screenshots/adventure.png)
 
-![image](arthur.png)
+### Adwaita Dark
 
-`AtelierSulphurpool`
+![Screenshot](/screenshots/adwaita-dark.png)
 
-![image](atelier-sulphurpool_dark.png)
+### After Hours
 
-`Atom`
+![Screenshot](/screenshots/after-hours.png)
 
-![image](atom.png)
+### Afterglow
 
-`AtomOneDark`
+![Screenshot](/screenshots/afterglow.png)
 
-![image](atom_one_dark.png)
+### Agave Dusk
 
-`Aura`
+![Screenshot](/screenshots/agave-dusk.png)
 
-![image](aura.png)
+### Agent Smith
 
-`Aurora`
+![Screenshot](/screenshots/agent-smith.png)
 
-![image](aurora.png)
+### Ainu Kaparamip (Dark)
 
-`Ayu Mirage`
+![Screenshot](/screenshots/ainu-kaparamip-dark.png)
 
-![image](ayu_mirage.png)
+### Aizen Dark
 
-`ayu`
+![Screenshot](/screenshots/aizen-dark.png)
 
-![image](ayu.png)
+### Aizome Kachi (Dark)
 
-`Banana Blueberry`
+![Screenshot](/screenshots/aizome-kachi-dark.png)
 
-![image](banana_blueberry.png)
+### Alien Blood
 
-`Batman`
+![Screenshot](/screenshots/alien-blood.png)
 
-![image](batman.png)
+### All-Nighter
 
-`Belafonte Night`
+![Screenshot](/screenshots/all-nighter.png)
 
-![image](belafonte_night.png)
+### AlxPro Dark
 
-`BirdsOfParadise`
+![Screenshot](/screenshots/alxpro-dark.png)
 
-![image](birds_of_paradise.png)
+### Amber CRT Retro
 
-`Black Metal (Bathory)`
+![Screenshot](/screenshots/amber-crt-retro.png)
 
-![image](black_metal_bathory.png)
+### Analog Heartbeat
 
-`Black Metal (Burzum)`
+![Screenshot](/screenshots/analog-heartbeat.png)
 
-![image](black_metal_burzum.png)
+### Analog Heartbeat: Phosphor
 
-`Black Metal (Dark Funeral)`
+![Screenshot](/screenshots/analog-heartbeat-phosphor.png)
 
-![image](black_metal_dark_funeral.png)
+### Analyzed Dark
 
-`Black Metal (Gorgoroth)`
+![Screenshot](/screenshots/analyzed-dark.png)
 
-![image](black_metal_gorgoroth.png)
+### Andromeda
 
-`Black Metal (Immortal)`
+![Screenshot](/screenshots/andromeda.png)
 
-![image](black_metal_immortal.png)
+### Apoc
 
-`Black Metal (Khold)`
+![Screenshot](/screenshots/apoc.png)
 
-![image](black_metal_khold.png)
+### Apple Classic
 
-`Black Metal (Marduk)`
+![Screenshot](/screenshots/apple-classic.png)
 
-![image](black_metal_marduk.png)
+### Apple System Colors
 
-`Black Metal (Mayhem)`
+![Screenshot](/screenshots/apple-system-colors.png)
 
-![image](black_metal_mayhem.png)
+### Arcoiris
 
-`Black Metal (Nile)`
+![Screenshot](/screenshots/arcoiris.png)
 
-![image](black_metal_nile.png)
+### Ardoise
 
-`Black Metal (Venom)`
+![Screenshot](/screenshots/ardoise.png)
 
-![image](black_metal_venom.png)
+### Argonaut
 
-`Black Metal`
+![Screenshot](/screenshots/argonaut.png)
 
-![image](black_metal.png)
+### Arizona Monsoon
 
-`Blazer`
+![Screenshot](/screenshots/arizona-monsoon.png)
 
-![image](blazer.png)
+### Arthur
 
-`Blue Matrix`
+![Screenshot](/screenshots/arthur.png)
 
-![image](blue_matrix.png)
+### Atelier Sulphurpool
 
-`BlueBerryPie`
+![Screenshot](/screenshots/atelier-sulphurpool.png)
 
-![image](blueberry_pie.png)
+### Atlas Ragnarok
 
-`BlueDolphin`
+![Screenshot](/screenshots/atlas-ragnarok.png)
 
-![image](BlueDolphin.png)
+### Atom Ant
 
-`BlulocoDark`
+![Screenshot](/screenshots/atom-ant.png)
 
-![image](bluloco_dark.png)
+### Atom One Dark
 
-`Borland`
+![Screenshot](/screenshots/atom-one-dark.png)
 
-![image](borland.png)
+### Atom
 
-`Box`
+![Screenshot](/screenshots/atom.png)
 
-![image](box.png)
+### Aubergine Royale
 
-`Breeze`
+![Screenshot](/screenshots/aubergine-royale.png)
 
-![image](breeze.png)
+### Aura Dark
 
-`Bright Lights`
+![Screenshot](/screenshots/aura-dark.png)
 
-![image](bright_lights.png)
+### Aura
 
-`Broadcast`
+![Screenshot](/screenshots/aura.png)
 
-![image](broadcast.png)
+### Aurora Drift
 
-`Brogrammer`
+![Screenshot](/screenshots/aurora-drift.png)
 
-![image](brogrammer.png)
+### Aurora Pause
 
-`C64`
+![Screenshot](/screenshots/aurora-pause.png)
 
-![image](c64.png)
+### Aurora
 
-`Calamity`
+![Screenshot](/screenshots/aurora.png)
 
-![image](calamity.png)
+### Autumn After Dark
 
-`catppuccin-frappe`
+![Screenshot](/screenshots/autumn-after-dark.png)
 
-![image](catppuccin-frappe.png)
+### Autumn Quilt
 
-`catppuccin-macchiato`
+![Screenshot](/screenshots/autumn-quilt.png)
 
-![image](catppuccin-macchiato.png)
+### Ayu Mirage
 
-`catppuccin-mocha`
+![Screenshot](/screenshots/ayu-mirage.png)
 
-![image](catppuccin-mocha.png)
+### Ayu
 
-`CGA`
+![Screenshot](/screenshots/ayu.png)
 
-![image](cga.png)
+### Aztec Sunset
 
-`Chalk`
+![Screenshot](/screenshots/aztec-sunset.png)
 
-![image](chalk.png)
+### Banana Blueberry
 
-`Chalkboard`
+![Screenshot](/screenshots/banana-blueberry.png)
 
-![image](chalkboard.png)
+### Banana Buggies
 
-`ChallengerDeep`
+![Screenshot](/screenshots/banana-buggies.png)
 
-![image](challenger_deep.png)
+### Banana Vac
 
-`Chester`
+![Screenshot](/screenshots/banana-vac.png)
 
-![image](chester.png)
+### Barbenheimer Bunker
 
-`Ciapre`
+![Screenshot](/screenshots/barbenheimer-bunker.png)
 
-![image](ciapre.png)
+### Barbenheimer Nuclear Sunrise
 
-`citruszest`
+![Screenshot](/screenshots/barbenheimer-nuclear-sunrise.png)
 
-![image](citruszest.png)
+### Barrel Cactus
 
-`Cobalt Neon`
+![Screenshot](/screenshots/barrel-cactus.png)
 
-![image](cobalt_neon.png)
+### Basalt & Brass
 
-`Cobalt2`
+![Screenshot](/screenshots/basalt--brass.png)
 
-![image](cobalt2.png)
+### base16-icy
 
-`CobaltNext-Dark`
+![Screenshot](/screenshots/base16-icy.png)
 
-![image](cobalt_next-dark.png)
+### Basileous Dark
 
-`CobaltNext-Minimal`
+![Screenshot](/screenshots/basileous-dark.png)
 
-![image](cobalt_next-minimal.png)
+### Batman
 
-`CobaltNext`
+![Screenshot](/screenshots/batman.png)
 
-![image](cobalt_next.png)
+### Bauhaus Dark
 
-`CrayonPonyFish`
+![Screenshot](/screenshots/bauhaus-dark.png)
 
-![image](crayon_pony_fish.png)
+### Belafonte Night
 
-`CutiePro`
+![Screenshot](/screenshots/belafonte-night.png)
 
-![image](CutiePro.png)
+### Belfry
 
-`Cyberdyne`
+![Screenshot](/screenshots/belfry.png)
 
-![image](cyberdyne.png)
+### Bengal Baluchari (Dark)
 
-`cyberpunk`
+![Screenshot](/screenshots/bengal-baluchari-dark.png)
 
-![image](cyberpunk.png)
+### Birds Of Paradise
 
-`CyberpunkScarletProtocol`
+![Screenshot](/screenshots/birds-of-paradise.png)
 
-![image](cyberpunk_scarlet_protocol.png)
+### Black Box Recorder
 
-`Dark Modern`
+![Screenshot](/screenshots/black-box-recorder.png)
 
-![image](dark_modern.png)
+### Black Cat
 
-`Dark Pastel`
+![Screenshot](/screenshots/black-cat.png)
 
-![image](dark_pastel.png)
+### Black Friday
 
-`Dark+`
+![Screenshot](/screenshots/black-friday.png)
 
-![image](dark_plus.png)
+### Black Metal (Bathory)
 
-`darkermatrix`
+![Screenshot](/screenshots/black-metal-bathory.png)
 
-![image](darkermatrix.png)
+### Black Metal (Burzum)
 
-`darkmatrix`
+![Screenshot](/screenshots/black-metal-burzum.png)
 
-![image](darkmatrix.png)
+### Black Metal (Dark Funeral)
 
-`Darkside`
+![Screenshot](/screenshots/black-metal-dark-funeral.png)
 
-![image](darkside.png)
+### Black Metal (Gorgoroth)
 
-`deep`
+![Screenshot](/screenshots/black-metal-gorgoroth.png)
 
-![image](deep.png)
+### Black Metal (Immortal)
 
-`Desert`
+![Screenshot](/screenshots/black-metal-immortal.png)
 
-![image](desert.png)
+### Black Metal (Khold)
 
-`detuned`
+![Screenshot](/screenshots/black-metal-khold.png)
 
-![image](detuned.png)
+### Black Metal (Marduk)
 
-`Dimidium`
+![Screenshot](/screenshots/black-metal-marduk.png)
 
-![image](dimidium.png)
+### Black Metal (Mayhem)
 
-`DimmedMonokai`
+![Screenshot](/screenshots/black-metal-mayhem.png)
 
-![image](dimmed_monokai.png)
+### Black Metal (Nile)
 
-`Django`
+![Screenshot](/screenshots/black-metal-nile.png)
 
-![image](django.png)
+### Black Metal (Venom)
 
-`DjangoRebornAgain`
+![Screenshot](/screenshots/black-metal-venom.png)
 
-![image](DjangoRebornAgain.png)
+### Black Metal
 
-`DjangoSmooth`
+![Screenshot](/screenshots/black-metal.png)
 
-![image](DjangoSmoothy.png)
+### Black Tie Starlight
 
-`Doom Peacock`
+![Screenshot](/screenshots/black-tie-starlight.png)
 
-![image](doom_peacock.png)
+### Blade Runner
 
-`DoomOne`
+![Screenshot](/screenshots/blade-runner.png)
 
-![image](doom_one.png)
+### Blazer
 
-`DotGov`
+![Screenshot](/screenshots/blazer.png)
 
-![image](dot_gov.png)
+### Blood Black
 
-`Dracula+`
+![Screenshot](/screenshots/blood-black.png)
 
-![image](dracula+.png)
+### Blood Dark
 
-`Dracula`
+![Screenshot](/screenshots/blood-dark.png)
 
-![image](dracula.png)
+### Blood Moon
 
-`duckbones`
+![Screenshot](/screenshots/blood-moon.png)
 
-![image](duckbones.png)
+### Blood Soft
 
-`Duotone Dark`
+![Screenshot](/screenshots/blood-soft.png)
 
-![image](duotone_dark.png)
+### Blue Berry Pie
 
-`Earthsong`
+![Screenshot](/screenshots/blue-berry-pie.png)
 
-![image](earthsong.png)
+### Blue Dolphin
 
-`electron-highlighter`
+![Screenshot](/screenshots/blue-dolphin.png)
 
-![image](electron-highlighter.png)
+### Blue Hour Desk
 
-`Elegant`
+![Screenshot](/screenshots/blue-hour-desk.png)
 
-![image](elegant.png)
+### Blue Matrix
 
-`Elemental`
+![Screenshot](/screenshots/blue-matrix.png)
 
-![image](elemental.png)
+### Blue Pill
 
-`Elementary`
+![Screenshot](/screenshots/blue-pill.png)
 
-![image](elementary.png)
+### Blue Ribbon Turkey
 
-`Embark`
+![Screenshot](/screenshots/blue-ribbon-turkey.png)
 
-![image](embark.png)
+### Bluloco Dark
 
-`embers-dark`
+![Screenshot](/screenshots/bluloco-dark.png)
 
-![image](embers.png)
+### Bobby B
 
-`ENCOM`
+![Screenshot](/screenshots/bobby-b.png)
 
-![image](encom.png)
+### Bordeaux Bijou
 
-`Espresso Libre`
+![Screenshot](/screenshots/bordeaux-bijou.png)
 
-![image](espresso_libre.png)
+### Borland
 
-`Espresso`
+![Screenshot](/screenshots/borland.png)
 
-![image](espresso.png)
+### Box
 
-`Everblush`
+![Screenshot](/screenshots/box.png)
 
-![image](everblush.png)
+### branch
 
-`Everforest Dark - Hard`
+![Screenshot](/screenshots/branch.png)
 
-![image](everforest_dark_hard.png)
+### Breeze
 
-`Fahrenheit`
+![Screenshot](/screenshots/breeze.png)
 
-![image](fahrenheit.png)
+### Bright Lights
 
-`Fairyfloss`
+![Screenshot](/screenshots/bright-lights.png)
 
-![image](fairyfloss.png)
+### Broadcast
 
-`farmhouse-dark`
+![Screenshot](/screenshots/broadcast.png)
 
-![image](farmhouse-dark.png)
+### Brogrammer
 
-`Fideloper`
+![Screenshot](/screenshots/brogrammer.png)
 
-![image](fideloper.png)
+### Builtin Dark
 
-`Firefly Traditional`
+![Screenshot](/screenshots/builtin-dark.png)
 
-![image](firefly-traditional.png)
+### Builtin Pastel Dark
 
-`FirefoxDev`
+![Screenshot](/screenshots/builtin-pastel-dark.png)
 
-![image](firefox_dev.png)
+### Builtin Tango Dark
 
-`Firewatch`
+![Screenshot](/screenshots/builtin-tango-dark.png)
 
-![image](firewatch.png)
+### Burnished Copper
 
-`FishTank`
+![Screenshot](/screenshots/burnished-copper.png)
 
-![image](fish_tank.png)
+### C64
 
-`Flat`
+![Screenshot](/screenshots/c64.png)
 
-![image](flat.png)
+### Calamity
 
-`Flatland`
+![Screenshot](/screenshots/calamity.png)
 
-![image](flatland.png)
+### Caliche
 
-`flexoki-dark`
+![Screenshot](/screenshots/caliche.png)
 
-![image](flexoki-dark.png)
+### Callie
 
-`Floraverse`
+![Screenshot](/screenshots/callie.png)
 
-![image](floraverse.png)
+### Campfire
 
-`ForestBlue`
+![Screenshot](/screenshots/campfire.png)
 
-![image](forest_blue.png)
+### Candle in the Window
 
-`Framer`
+![Screenshot](/screenshots/candle-in-the-window.png)
 
-![image](framer.png)
+### Candlelight
 
-`FrontEndDelight`
+![Screenshot](/screenshots/candlelight.png)
 
-![image](front_end_delight.png)
+### Candlelit Table
 
-`FunForrest`
+![Screenshot](/screenshots/candlelit-table.png)
 
-![image](fun_forrest.png)
+### Canyon Shadow
 
-`Galaxy`
+![Screenshot](/screenshots/canyon-shadow.png)
 
-![image](galaxy.png)
+### Canyon Walnut
 
-`Galizur`
+![Screenshot](/screenshots/canyon-walnut.png)
 
-![image](galizur.png)
+### Carbon Bloom
 
-`Ghostty Default StyleDark`
+![Screenshot](/screenshots/carbon-bloom.png)
 
-![image](ghostty_default_style_dark.png)
+### Carbonfox
 
-`GitHub Dark`
+![Screenshot](/screenshots/carbonfox.png)
 
-![image](github_dark.png)
+### Catppuccin Frappe
 
-`GitHub-Dark-Colorblind`
+![Screenshot](/screenshots/catppuccin-frappe.png)
 
-![image](github-dark-colorblind.png)
+### Catppuccin Macchiato
 
-`GitHub-Dark-Default`
+![Screenshot](/screenshots/catppuccin-macchiato.png)
 
-![image](github-dark-default.png)
+### Catppuccin Mocha
 
-`GitHub-Dark-Dimmed`
+![Screenshot](/screenshots/catppuccin-mocha.png)
 
-![image](github-dark-dimmed.png)
+### Catthode
 
-`GitHub-Dark-High-Contrast`
+![Screenshot](/screenshots/catthode.png)
 
-![image](github-dark-high-contrast.png)
+### CGA
 
-`GitLab-Dark-Grey`
+![Screenshot](/screenshots/cga.png)
 
-![image](git_lab-dark-grey.png)
+### Chalk
 
-`GitLab-Dark`
+![Screenshot](/screenshots/chalk.png)
 
-![image](git_lab-dark.png)
+### Chalkboard
 
-`Glacier`
+![Screenshot](/screenshots/chalkboard.png)
 
-![image](glacier.png)
+### Challenger Deep
 
-`Grape`
+![Screenshot](/screenshots/challenger-deep.png)
 
-![image](grape.png)
+### Charcoal
 
-`Grass`
+![Screenshot](/screenshots/charcoal.png)
 
-![image](grass.png)
+### Chester
 
-`Grey-green`
+![Screenshot](/screenshots/chester.png)
 
-![image](grey-green.png)
+### Cholla
 
-`gruber-darker`
+![Screenshot](/screenshots/cholla.png)
 
-![image](gruber-darker.png)
+### Ciapre
 
-`gruvbox-material`
+![Screenshot](/screenshots/ciapre.png)
 
-![image](gruvbox_material.png)
+### Cider Press
 
-`GruvboxDark`
+![Screenshot](/screenshots/cider-press.png)
 
-![image](gruvbox_dark.png)
+### Cinnamon Cinema
 
-`GruvboxDarkHard`
+![Screenshot](/screenshots/cinnamon-cinema.png)
 
-![image](gruvbox_dark_hard.png)
+### Citrus Ink
 
-`Guezwhoz`
+![Screenshot](/screenshots/citrus-ink.png)
 
-![image](guezwhoz.png)
+### Citruszest
 
-`Hacktober`
+![Screenshot](/screenshots/citruszest.png)
 
-![image](hacktober.png)
+### Claude Dark
 
-`Hardcore`
+![Screenshot](/screenshots/claude-dark.png)
 
-![image](hardcore.png)
+### Clear Dark
 
-`Harper`
+![Screenshot](/screenshots/clear-dark.png)
 
-![image](harper.png)
+### Clearsight Soft
 
-`Havn Skumring`
+![Screenshot](/screenshots/clearsight-soft.png)
 
-![image](havn_skumring.png)
+### Clearsight
 
-`HaX0R_BLUE`
+![Screenshot](/screenshots/clearsight.png)
 
-![image](hax0r_blue.png)
+### Clockwork Gold
 
-`HaX0R_GR33N`
+![Screenshot](/screenshots/clockwork-gold.png)
 
-![image](hax0r_gr33n.png)
+### Clu
 
-`HaX0R_R3D`
+![Screenshot](/screenshots/clu.png)
 
-![image](hax0r_r3d.png)
+### Coal in the Console
 
-`heeler`
+![Screenshot](/screenshots/coal-in-the-console.png)
 
-![image](heeler.png)
+### Cobalt Foundry
 
-`Highway`
+![Screenshot](/screenshots/cobalt-foundry.png)
 
-![image](highway.png)
+### Cobalt Neon
 
-`Hipster Green`
+![Screenshot](/screenshots/cobalt-neon.png)
 
-![image](hipster_green.png)
+### Cobalt Next Dark
 
-`Hivacruz`
+![Screenshot](/screenshots/cobalt-next-dark.png)
 
-![image](hivacruz.png)
+### Cobalt Next Minimal
 
-`Homebrew`
+![Screenshot](/screenshots/cobalt-next-minimal.png)
 
-![image](homebrew.png)
+### Cobalt Next
 
-`Hopscotch.256`
+![Screenshot](/screenshots/cobalt-next.png)
 
-![image](hopscotch_256.png)
+### Cobalt Reverie
 
-`Hopscotch`
+![Screenshot](/screenshots/cobalt-reverie.png)
 
-![image](hopscotch.png)
+### Cobalt2
 
-`Horizon`
+![Screenshot](/screenshots/cobalt2.png)
 
-![image](horizon.png)
+### Cobweb
 
-`Hurtado`
+![Screenshot](/screenshots/cobweb.png)
 
-![image](hurtado.png)
+### Code 2026 Dark
 
-`Hybrid`
+![Screenshot](/screenshots/code-2026-dark.png)
 
-![image](hybrid.png)
+### Comma Club
 
-`IC_Green_PPL`
+![Screenshot](/screenshots/comma-club.png)
 
-![image](ic_green_ppl.png)
+### Condo — Dancing to Miles
 
-`IC_Orange_PPL`
+![Screenshot](/screenshots/condo----dancing-to-miles.png)
 
-![image](ic_orange_ppl.png)
+### Condo — Green and Purple Head
 
-`iceberg-dark`
+![Screenshot](/screenshots/condo----green-and-purple-head.png)
 
-![image](iceberg.png)
+### Condo — Lost at Sea
 
-`idea`
+![Screenshot](/screenshots/condo----lost-at-sea.png)
 
-![image](idea.png)
+### Condo — Nude 33
 
-`idleToes`
+![Screenshot](/screenshots/condo----nude-33.png)
 
-![image](idleToes.png)
+### Condo — The Fallen Butler
 
-`IR_Black`
+![Screenshot](/screenshots/condo----the-fallen-butler.png)
 
-![image](ir_black.png)
+### Condo — Untitled 1983
 
-`IRIX Console`
+![Screenshot](/screenshots/condo----untitled-1983.png)
 
-![image](irix_console.png)
+### Confetti Countdown
 
-`IRIX Terminal`
+![Screenshot](/screenshots/confetti-countdown.png)
 
-![image](irix_terminal.png)
+### Cool Night
 
-`iTerm2 Dark Background`
+![Screenshot](/screenshots/cool-night.png)
 
-![image](iterm2-dark-background.png)
+### Copper Canyon
 
-`iTerm2 Default`
+![Screenshot](/screenshots/copper-canyon.png)
 
-![image](iterm2-default.png)
+### Copper Cuvée
 
-`iTerm2 Pastel Dark Background`
+![Screenshot](/screenshots/copper-cuvee.png)
 
-![image](iterm2-pastel-dark-background.png)
+### Cornucopia
 
-`iTerm2 Smoooooth`
+![Screenshot](/screenshots/cornucopia.png)
 
-![image](iterm2-smoooooth.png)
+### Count Terminal
 
-`iTerm2 Solarized Dark`
+![Screenshot](/screenshots/count-terminal.png)
 
-![image](iterm2-solarized-dark.png)
+### Cranberry Sauce
 
-`iTerm2 Tango Dark`
+![Screenshot](/screenshots/cranberry-sauce.png)
 
-![image](iterm2-tango-dark.png)
+### Crayon Pony Fish
 
-`Jackie Brown`
+![Screenshot](/screenshots/crayon-pony-fish.png)
 
-![image](jackie_brown.png)
+### CRT Afterglow
 
-`Japanesque`
+![Screenshot](/screenshots/crt-afterglow.png)
 
-![image](japanesque.png)
+### CRT Amber
 
-`Jellybeans`
+![Screenshot](/screenshots/crt-amber.png)
 
-![image](jellybeans.png)
+### Crufty
 
-`JetBrains Darcula`
+![Screenshot](/screenshots/crufty.png)
 
-![image](jetbrains_darcula.png)
+### Crypt Keeper
 
-`jubi`
+![Screenshot](/screenshots/crypt-keeper.png)
 
-![image](jubi.png)
+### Crystal Ball
 
-`Kanagawa Dragon`
+![Screenshot](/screenshots/crystal-ball.png)
 
-![image](kanagawa-dragon.png)
+### Cursed VHS
 
-`Kanagawa Wave`
+![Screenshot](/screenshots/cursed-vhs.png)
 
-![image](kanagawa-wave.png)
+### Cursor Dark
 
-`kanagawabones`
+![Screenshot](/screenshots/cursor-dark.png)
 
-![image](kanagawabones.png)
+### Cutie Pro
 
-`Kibble`
+![Screenshot](/screenshots/cutie-pro.png)
 
-![image](kibble.png)
+### Cyberdyne
 
-`Kolorit`
+![Screenshot](/screenshots/cyberdyne.png)
 
-![image](kolorit.png)
+### Cyberpunk Scarlet Protocol
 
-`Konsolas`
+![Screenshot](/screenshots/cyberpunk-scarlet-protocol.png)
 
-![image](konsolas.png)
+### cyberpunk-icy
 
-`kurokula`
+![Screenshot](/screenshots/cyberpunk-icy.png)
 
-![image](kurokula.png)
+### Cyberpunk
 
-`Lab Fox`
+![Screenshot](/screenshots/cyberpunk.png)
 
-![image](lab_fox.png)
+### Cypher
 
-`Laser`
+![Screenshot](/screenshots/cypher.png)
 
-![image](laser.png)
+### Dalton Dark
 
-`Later This Evening`
+![Screenshot](/screenshots/dalton-dark.png)
 
-![image](later_this_evening.png)
+### Damson
 
-`Lavandula`
+![Screenshot](/screenshots/damson.png)
 
-![image](lavandula.png)
+### Danger Island
 
-`LiquidCarbon`
+![Screenshot](/screenshots/danger-island.png)
 
-![image](liquid_carbon.png)
+### Danqing Ink (Dark)
 
-`LiquidCarbonTransparent`
+![Screenshot](/screenshots/danqing-ink-dark.png)
 
-![image](liquid_carbon_transparent.png)
+### Dark 2026
 
-`LiquidCarbonTransparentInverse`
+![Screenshot](/screenshots/dark-2026.png)
 
-![image](liquid_carbon_transparent_inverse.png)
+### Dark Modern
 
-`lovelace`
+![Screenshot](/screenshots/dark-modern.png)
 
-![image](lovelace.png)
+### Dark Pastel
 
-`Mariana`
+![Screenshot](/screenshots/dark-pastel.png)
 
-![image](mariana.png)
+### Dark+
 
-`MaterialDark`
+![Screenshot](/screenshots/dark.png)
 
-![image](material_dark.png)
+### Darkermatrix
 
-`MaterialDarker`
+![Screenshot](/screenshots/darkermatrix.png)
 
-![image](material_darker.png)
+### Darkmatrix
 
-`MaterialDesignColors`
+![Screenshot](/screenshots/darkmatrix.png)
 
-![image](material_design_colors.png)
+### Darkside
 
-`MaterialOcean`
+![Screenshot](/screenshots/darkside.png)
 
-![image](material_ocean.png)
+### datum (dark)
 
-`Mathias`
+![Screenshot](/screenshots/datum-dark.png)
 
-![image](mathias.png)
+### De Amaral — Alquimia Plata
 
-`matrix`
+![Screenshot](/screenshots/de-amaral----alquimia-plata.png)
 
-![image](matrix.png)
+### De Amaral — Cenit 2
 
-`Medallion`
+![Screenshot](/screenshots/de-amaral----cenit-2.png)
 
-![image](medallion.png)
+### De Amaral — Lienzo B
 
-`Melange_dark`
+![Screenshot](/screenshots/de-amaral----lienzo-b.png)
 
-![image](melange_dark.png)
+### De Amaral — Moya F
 
-`Mellifluous`
+![Screenshot](/screenshots/de-amaral----moya-f.png)
 
-![image](mellifluous.png)
+### De Amaral — Nébula 8
 
-`mellow`
+![Screenshot](/screenshots/de-amaral----nebula-8.png)
 
-![image](mellow.png)
+### De Amaral — Pirámide D
 
-`miasma`
+![Screenshot](/screenshots/de-amaral----piramide-d.png)
 
-![image](miasma.png)
+### Dead Letter Office
 
-`midnight-in-mojave`
+![Screenshot](/screenshots/dead-letter-office.png)
 
-![image](midnight_in_mojave.png)
+### Deep Current
 
-`Mirage`
+![Screenshot](/screenshots/deep-current.png)
 
-![image](mirage.png)
+### Deep In Purple
 
-`Misterioso`
+![Screenshot](/screenshots/deep-in-purple.png)
 
-![image](misterioso.png)
+### Deep Laurel
 
-`Molokai`
+![Screenshot](/screenshots/deep-laurel.png)
 
-![image](molokai.png)
+### Deep Orchard
 
-`MonaLisa`
+![Screenshot](/screenshots/deep-orchard.png)
 
-![image](mona_lisa.png)
+### Deep
 
-`Monokai Classic`
+![Screenshot](/screenshots/deep.png)
 
-![image](monokai_classic.png)
+### Demuth — Calla Lilies
 
-`Monokai Pro Machine`
+![Screenshot](/screenshots/demuth----calla-lilies.png)
 
-![image](monokai_pro_machine.png)
+### Desert Bloom
 
-`Monokai Pro Octagon`
+![Screenshot](/screenshots/desert-bloom.png)
 
-![image](monokai_pro_octagon.png)
+### Desert Moon
 
-`Monokai Pro Ristretto`
+![Screenshot](/screenshots/desert-moon.png)
 
-![image](monokai_pro_ristretto.png)
+### Desert Rose
 
-`Monokai Pro Spectrum`
+![Screenshot](/screenshots/desert-rose.png)
 
-![image](monokai_pro_spectrum.png)
+### Desert Thunder
 
-`Monokai Pro`
+![Screenshot](/screenshots/desert-thunder.png)
 
-![image](monokai_pro.png)
+### Desert
 
-`Monokai Remastered`
+![Screenshot](/screenshots/desert.png)
 
-![image](monokai_remastered.png)
+### Detroit After Dark
 
-`Monokai Soda`
+![Screenshot](/screenshots/detroit-after-dark.png)
 
-![image](monokai_soda.png)
+### Detuned
 
-`Monokai Vivid`
+![Screenshot](/screenshots/detuned.png)
 
-![image](monokai_vivid.png)
+### Diary of a Lunatic
 
-`moonfly`
+![Screenshot](/screenshots/diary-of-a-lunatic.png)
 
-![image](moonfly.png)
+### Dimidium
 
-`N0tch2k`
+![Screenshot](/screenshots/dimidium.png)
 
-![image](n0tch2k.png)
+### Dimmed Monokai
 
-`neobones_dark`
+![Screenshot](/screenshots/dimmed-monokai.png)
 
-![image](neobones_dark.png)
+### Disco Diff
 
-`Neon`
+![Screenshot](/screenshots/disco-diff.png)
 
-![image](neon.png)
+### Django Reborn Again
 
-`Neopolitan`
+![Screenshot](/screenshots/django-reborn-again.png)
 
-![image](neopolitan.png)
+### Django Smooth
 
-`Neutron`
+![Screenshot](/screenshots/django-smooth.png)
 
-![image](neutron.png)
+### Django
 
-`nightfox`
+![Screenshot](/screenshots/django.png)
 
-![image](nightfox.png)
+### Dogbody
 
-`NightLion v1`
+![Screenshot](/screenshots/dogbody.png)
 
-![image](nightlion_v1.png)
+### Dogxi Misty
 
-`NightLion v2`
+![Screenshot](/screenshots/dogxi-misty.png)
 
-![image](nightlion_v2.png)
+### Don't Panic
 
-`NightOwl`
+![Screenshot](/screenshots/dont-panic.png)
 
-![image](night_owl.png)
+### Doom One
 
-`niji`
+![Screenshot](/screenshots/doom-one.png)
 
-![image](niji.png)
+### Doom Peacock
 
-`Nocturnal Winter`
+![Screenshot](/screenshots/doom-peacock.png)
 
-![image](nocturnal_winter.png)
+### Dot Gov
 
-`nord-wave`
+![Screenshot](/screenshots/dot-gov.png)
 
-![image](nord-wave.png)
+### Dozer
 
-`nord`
+![Screenshot](/screenshots/dozer.png)
 
-![image](nord.png)
+### Dracula+ High Contrast
 
-`NvimDark`
+![Screenshot](/screenshots/dracula-high-contrast.png)
 
-![image](NvimDark.png)
+### Dracula+
 
-`Obsidian`
+![Screenshot](/screenshots/dracula.png)
 
-![image](obsidian.png)
+### Dracula
 
-`Ocean`
+![Screenshot](/screenshots/dracula.png)
 
-![image](ocean.png)
+### Dream Onward
 
-`Oceanic-Next`
+![Screenshot](/screenshots/dream-onward.png)
 
-![image](oceanic_next.png)
+### Dreidel Spin
 
-`OceanicMaterial`
+![Screenshot](/screenshots/dreidel-spin.png)
 
-![image](oceanic_material.png)
+### Driftwood
 
-`Ollie`
+![Screenshot](/screenshots/driftwood.png)
 
-![image](ollie.png)
+### Duckbones
 
-`One Double Dark`
+![Screenshot](/screenshots/duckbones.png)
 
-![image](one_double_dark.png)
+### Duotone Dark
 
-`OneHalfDark`
+![Screenshot](/screenshots/duotone-dark.png)
 
-![image](onehalfdark.png)
+### Dusk in Cashmere
 
-`Operator Mono Dark`
+![Screenshot](/screenshots/dusk-in-cashmere.png)
 
-![image](operator_mono_dark.png)
+### Duskfox
 
-`Overnight Slumber`
+![Screenshot](/screenshots/duskfox.png)
 
-![image](overnight_slumber.png)
+### Duskwater
 
-`Oxocarbon`
+![Screenshot](/screenshots/duskwater.png)
 
-![image](oxocarbon.png)
+### Earthsong
 
-`PaleNightHC`
+![Screenshot](/screenshots/earthsong.png)
 
-![image](PaleNightHC.png)
+### Eclipse
 
-`Pandora`
+![Screenshot](/screenshots/eclipse.png)
 
-![image](pandora.png)
+### Ectoplasm
 
-`Paraiso Dark`
+![Screenshot](/screenshots/ectoplasm.png)
 
-![image](paraiso_dark.png)
+### Edo Cha (Dark)
 
-`PaulMillr`
+![Screenshot](/screenshots/edo-cha-dark.png)
 
-![image](paul_millr.png)
+### Eight Bright Nights
 
-`PencilDark`
+![Screenshot](/screenshots/eight-bright-nights.png)
 
-![image](pencil_dark.png)
+### Eight Hundred
 
-`Peppermint`
+![Screenshot](/screenshots/eight-hundred.png)
 
-![image](peppermint.png)
+### Electric Mayhem
 
-`Phala Green Dark`
+![Screenshot](/screenshots/electric-mayhem.png)
 
-![image](phala_green_dark.png)
+### Electric Voodoo
 
-`Pnevma`
+![Screenshot](/screenshots/electric-voodoo.png)
 
-![image](pnevma.png)
+### Electron Highlighter
 
-`Popping and Locking`
+![Screenshot](/screenshots/electron-highlighter.png)
 
-![image](popping_and_locking.png)
+### Elegant
 
-`Pro`
+![Screenshot](/screenshots/elegant.png)
 
-![image](pro.png)
+### Elemental
 
-`Purple Rain`
+![Screenshot](/screenshots/elemental.png)
 
-![image](purple_rain.png)
+### Elementary
 
-`purplepeter`
+![Screenshot](/screenshots/elementary.png)
 
-![image](purplepeter.png)
+### Embark
 
-`Rapture`
+![Screenshot](/screenshots/embark.png)
 
-![image](rapture.png)
+### Ember Peak
 
-`Raycast_Dark`
+![Screenshot](/screenshots/ember-peak.png)
 
-![image](raycast_dark.png)
+### Ember
 
-`rebecca`
+![Screenshot](/screenshots/ember.png)
 
-![image](rebecca.png)
+### Emberglass
 
-`Red Alert`
+![Screenshot](/screenshots/emberglass.png)
 
-![image](red_alert.png)
+### Embers Dark
 
-`Red Planet`
+![Screenshot](/screenshots/embers-dark.png)
 
-![image](red_planet.png)
+### Emerald Encore
 
-`Red Sands`
+![Screenshot](/screenshots/emerald-encore.png)
 
-![image](red_sands.png)
+### Emerald Synth
 
-`Relaxed`
+![Screenshot](/screenshots/emerald-synth.png)
 
-![image](relaxed.png)
+### ENCOM
 
-`Retro`
+![Screenshot](/screenshots/encom.png)
 
-![image](retro.png)
+### Espresso Afterglow
 
-`RetroLegends`
+![Screenshot](/screenshots/espresso-afterglow.png)
 
-![image](RetroLegends.png)
+### Espresso Libre
 
-`Rippedcasts`
+![Screenshot](/screenshots/espresso-libre.png)
 
-![image](rippedcasts.png)
+### Espresso
 
-`rose-pine-moon`
+![Screenshot](/screenshots/espresso.png)
 
-![image](rose-pine-moon.png)
+### Evening Iris
 
-`rose-pine`
+![Screenshot](/screenshots/evening-iris.png)
 
-![image](rose-pine.png)
+### Eventide
 
-`Rouge 2`
+![Screenshot](/screenshots/eventide.png)
 
-![image](rouge_2.png)
+### Everblush
 
-`Royal`
+![Screenshot](/screenshots/everblush.png)
 
-![image](royal.png)
+### Everforest Dark Hard
 
-`Ryuuko`
+![Screenshot](/screenshots/everforest-dark-hard.png)
 
-![image](ryuuko.png)
+### Everforest Dark Med
 
-`Sakura`
+![Screenshot](/screenshots/everforest-dark-med.png)
 
-![image](sakura.png)
+### Everforest Dark Soft
 
-`Scarlet Protocol`
+![Screenshot](/screenshots/everforest-dark-soft.png)
 
-![image](scarlet_protocol.png)
+### Evergreen Escape
 
-`Seafoam Pastel`
+![Screenshot](/screenshots/evergreen-escape.png)
 
-![image](seafoam_pastel.png)
+### Evergreen
 
-`SeaShells`
+![Screenshot](/screenshots/evergreen.png)
 
-![image](sea_shells.png)
+### everslate
 
-`selenized-dark`
+![Screenshot](/screenshots/everslate.png)
 
-![image](selenized-dark.png)
+### EVH FrankenTone
 
-`seoulbones_dark`
+![Screenshot](/screenshots/evh-frankentone.png)
 
-![image](seoulbones_dark.png)
+### eyesclosed
 
-`Seti`
+![Screenshot](/screenshots/eyesclosed.png)
 
-![image](seti.png)
+### Fahrenheit
 
-`shades-of-purple`
+![Screenshot](/screenshots/fahrenheit.png)
 
-![image](ShadesOfPurple.png)
+### Fairyfloss
 
-`Shaman`
+![Screenshot](/screenshots/fairyfloss.png)
 
-![image](shaman.png)
+### Farmhouse Dark
 
-`Slate`
+![Screenshot](/screenshots/farmhouse-dark.png)
 
-![image](slate.png)
+### Festival of Bytes
 
-`SleepyHollow`
+![Screenshot](/screenshots/festival-of-bytes.png)
 
-![image](SleepyHollow.png)
+### Fideloper
 
-`Smyck`
+![Screenshot](/screenshots/fideloper.png)
 
-![image](smyck.png)
+### Fig & Smoke
 
-`Snazzy Soft`
+![Screenshot](/screenshots/fig--smoke.png)
 
-![image](snazzy_soft.png)
+### Firefly Traditional
 
-`Snazzy`
+![Screenshot](/screenshots/firefly-traditional.png)
 
-![image](snazzy.png)
+### Firefox Dev
 
-`SoftServer`
+![Screenshot](/screenshots/firefox-dev.png)
 
-![image](soft_server.png)
+### Fireside Feast
 
-`Solarized Darcula`
+![Screenshot](/screenshots/fireside-feast.png)
 
-![image](solarized_darcula.png)
+### Firewatch
 
-`Solarized Dark - Patched`
+![Screenshot](/screenshots/firewatch.png)
 
-![image](solarized_dark_patched.png)
+### Fish Tank
 
-`Solarized Dark Higher Contrast`
+![Screenshot](/screenshots/fish-tank.png)
 
-![image](solarized_dark_higher_contrast.png)
+### Flat
 
-`solarized-osaka-night`
+![Screenshot](/screenshots/flat.png)
 
-![image](solarized-osaka-night.png)
+### Flatland
 
-`sonokai`
+![Screenshot](/screenshots/flatland.png)
 
-![image](sonokai.png)
+### Flexoki Dark
 
-`Spacedust`
+![Screenshot](/screenshots/flexoki-dark.png)
 
-![image](spacedust.png)
+### Floraverse
 
-`SpaceGray Bright`
+![Screenshot](/screenshots/floraverse.png)
 
-![image](spacegray_bright.png)
+### Flynt Dark
 
-`SpaceGray Eighties Dull`
+![Screenshot](/screenshots/flynt-dark.png)
 
-![image](spacegray_eighties_dull.png)
+### Forest Blue
 
-`SpaceGray Eighties`
+![Screenshot](/screenshots/forest-blue.png)
 
-![image](spacegray_eighties.png)
+### Forge Ember
 
-`SpaceGray`
+![Screenshot](/screenshots/forge-ember.png)
 
-![image](space_gray.png)
+### Forged in Steel
 
-`Spiderman`
+![Screenshot](/screenshots/forged-in-steel.png)
 
-![image](spiderman.png)
+### Framer
 
-`Square`
+![Screenshot](/screenshots/framer.png)
 
-![image](square.png)
+### Freak Show
 
-`Squirrelsong Dark`
+![Screenshot](/screenshots/freak-show.png)
 
-![image](squirrelsong_dark.png)
+### Front End Delight
 
-`srcery`
+![Screenshot](/screenshots/front-end-delight.png)
 
-![image](srcery.png)
+### Fun Forrest
 
-`starlight`
+![Screenshot](/screenshots/fun-forrest.png)
 
-![image](starlight.png)
+### Galaxy
 
-`Sublette`
+![Screenshot](/screenshots/galaxy.png)
 
-![image](sublette.png)
+### Galizur
 
-`Subliminal`
+![Screenshot](/screenshots/galizur.png)
 
-![image](subliminal.png)
+### Ghost Circuit
 
-`Sugarplum`
+![Screenshot](/screenshots/ghost-circuit.png)
 
-![image](sugarplum.png)
+### Ghostty Default Style Dark
 
-`Sundried`
+![Screenshot](/screenshots/ghostty-default-style-dark.png)
 
-![image](sundried.png)
+### Gift Wrap Party
 
-`Symfonic`
+![Screenshot](/screenshots/gift-wrap-party.png)
 
-![image](symfonic.png)
+### Gilded-Forest-Dark
 
-`synthwave-everything`
+![Screenshot](/screenshots/gilded-forest-dark.png)
 
-![image](synthwave-everything.png)
+### Gingerbread Debugger
 
-`synthwave`
+![Screenshot](/screenshots/gingerbread-debugger.png)
 
-![image](synthwave.png)
+### GitHub Dark Colorblind
 
-`SynthwaveAlpha`
+![Screenshot](/screenshots/github-dark-colorblind.png)
 
-![image](synthwave_alpha.png)
+### GitHub Dark Default
 
-`Tearout`
+![Screenshot](/screenshots/github-dark-default.png)
 
-![image](tearout.png)
+### GitHub Dark Dimmed
 
-`Teerb`
+![Screenshot](/screenshots/github-dark-dimmed.png)
 
-![image](teerb.png)
+### GitHub Dark High Contrast
 
-`terafox`
+![Screenshot](/screenshots/github-dark-high-contrast.png)
 
-![image](terafox.png)
+### GitHub Dark
 
-`Terminal Basic Dark`
+![Screenshot](/screenshots/github-dark.png)
 
-![image](terminal_basic_dark.png)
+### GitLab Dark Grey
 
-`Thayer Bright`
+![Screenshot](/screenshots/gitlab-dark-grey.png)
 
-![image](thayer_bright.png)
+### GitLab Dark
 
-`The Hulk`
+![Screenshot](/screenshots/gitlab-dark.png)
 
-![image](the_hulk.png)
+### Glacier
 
-`Tinacious Design (Dark)`
+![Screenshot](/screenshots/glacier.png)
 
-![image](tinacious_design_dark.png)
+### Gleam Classic
 
-`tokyonight-storm`
+![Screenshot](/screenshots/gleam-classic.png)
 
-![image](tokyonight-storm.png)
+### Gleam
 
-`tokyonight`
+![Screenshot](/screenshots/gleam.png)
 
-![image](tokyonight.png)
+### Gotham Noir - Arkham Slate
 
-`tokyonight_moon`
+![Screenshot](/screenshots/gotham-noir---arkham-slate.png)
 
-![image](tokyonight-moon.png)
+### Gotham Noir - Batcomputer
 
-`tokyonight_night`
+![Screenshot](/screenshots/gotham-noir---batcomputer.png)
 
-![image](tokyonight-night.png)
+### Gotham Noir - Vengeance
 
-`Tomorrow Night Blue`
+![Screenshot](/screenshots/gotham-noir---vengeance.png)
 
-![image](tomorrow_night_blue.png)
+### Gotham Noir - Year One
 
-`Tomorrow Night Bright`
+![Screenshot](/screenshots/gotham-noir---year-one.png)
 
-![image](tomorrow_night_bright.png)
+### Grand Terminal
 
-`Tomorrow Night Burns`
+![Screenshot](/screenshots/grand-terminal.png)
 
-![image](tomorrow_night_burns.png)
+### Grape
 
-`Tomorrow Night Eighties`
+![Screenshot](/screenshots/grape.png)
 
-![image](tomorrow_night_eighties.png)
+### Graphite
 
-`Tomorrow Night`
+![Screenshot](/screenshots/graphite.png)
 
-![image](tomorrow_night.png)
+### Grass
 
-`ToyChest`
+![Screenshot](/screenshots/grass.png)
 
-![image](toy_chest.png)
+### Graveyard Shift
 
-`Treehouse`
+![Screenshot](/screenshots/graveyard-shift.png)
 
-![image](treehouse.png)
+### Gravy
 
-`Twilight`
+![Screenshot](/screenshots/gravy.png)
 
-![image](twilight.png)
+### Great Hall
 
-`Ubuntu`
+![Screenshot](/screenshots/great-hall.png)
 
-![image](ubuntu.png)
+### Green Bean Casserole
 
-`UltraDark`
+![Screenshot](/screenshots/green-bean-casserole.png)
 
-![image](ultradark.png)
+### Green Phosphor CRT
 
-`UltraViolent`
+![Screenshot](/screenshots/green-phosphor-crt.png)
 
-![image](ultra_violent.png)
+### Green Screen
 
-`UnderTheSea`
+![Screenshot](/screenshots/green-screen.png)
 
-![image](under_the_sea.png)
+### Grey Green
 
-`Urple`
+![Screenshot](/screenshots/grey-green.png)
 
-![image](urple.png)
+### Grok Night
 
-`Vague`
+![Screenshot](/screenshots/grok-night.png)
 
-![image](vague.png)
+### Gruber Darker Legacy
 
-`Vaughn`
+![Screenshot](/screenshots/gruber-darker-legacy.png)
 
-![image](vaughn.png)
+### Gruber Darker
 
-`Vesper`
+![Screenshot](/screenshots/gruber-darker.png)
 
-![image](vesper.png)
+### Gruvbox Dark Hard
 
-`VibrantInk`
+![Screenshot](/screenshots/gruvbox-dark-hard.png)
 
-![image](vibrant_ink.png)
+### Gruvbox Dark
 
-`Violet Dark`
+![Screenshot](/screenshots/gruvbox-dark.png)
 
-![image](violet_dark.png)
+### Gruvbox Material Dark
 
-`violite`
+![Screenshot](/screenshots/gruvbox-material-dark.png)
 
-![image](violite.png)
+### Gruvbox Material
 
-`WarmNeon`
+![Screenshot](/screenshots/gruvbox-material.png)
 
-![image](warm_neon.png)
+### Guezwhoz
 
-`Wez`
+![Screenshot](/screenshots/guezwhoz.png)
 
-![image](wez.png)
+### Gujarat Navratri (Dark)
 
-`Whimsy`
+![Screenshot](/screenshots/gujarat-navratri-dark.png)
 
-![image](whimsy.png)
+### Hacktober
 
-`WildCherry`
+![Screenshot](/screenshots/hacktober.png)
 
-![image](wild_cherry.png)
+### Hadal Bloom
 
-`wilmersdorf`
+![Screenshot](/screenshots/hadal-bloom.png)
 
-![image](wilmersdorf.png)
+### Happy New Year
 
-`Wombat`
+![Screenshot](/screenshots/happy-new-year.png)
 
-![image](wombat.png)
+### Harbor Velvet
 
-`Wryan`
+![Screenshot](/screenshots/harbor-velvet.png)
 
-![image](wryan.png)
+### Hardcore
 
-`xcodedark`
+![Screenshot](/screenshots/hardcore.png)
 
-![image](xcodedark.png)
+### Harper
 
-`xcodedarkhc`
+![Screenshot](/screenshots/harper.png)
 
-![image](xcodedarkhc.png)
+### Harvest Moon
 
-`xcodewwdc`
+![Screenshot](/screenshots/harvest-moon.png)
 
-![image](xcodewwdc.png)
+### Harvest Time Moon
 
-`zenbones_dark`
+![Screenshot](/screenshots/harvest-time-moon.png)
 
-![image](zenbones_dark.png)
+### Haunted House
 
-`Zenburn`
+![Screenshot](/screenshots/haunted-house.png)
 
-![image](zenburn.png)
+### Havn Skumring
 
-`zenburned`
+![Screenshot](/screenshots/havn-skumring.png)
 
-![image](zenburned.png)
+### HaX0R Blue
 
-`zenwritten_dark`
+![Screenshot](/screenshots/hax0r-blue.png)
 
-![image](zenwritten_dark.png)
+### HaX0R Gr33N
 
-## Light Themes<a name="lightthemes"><a/>
+![Screenshot](/screenshots/hax0r-gr33n.png)
 
-`3024 Day`
+### HaX0R R3D
 
-![image](3024_day.png)
+![Screenshot](/screenshots/hax0r-r3d.png)
 
-`Adwaita`
+### Hearthside Pages
 
-![image](adwaita.png)
+![Screenshot](/screenshots/hearthside-pages.png)
 
-`Alabaster`
+### Heeler
 
-![image](alabaster.png)
+![Screenshot](/screenshots/heeler.png)
 
-`Apple System Colors Light`
+### Hellfire
 
-![image](apple_system_colors_light.png)
+![Screenshot](/screenshots/hellfire.png)
 
-`AtomOneLight`
+### High Ocean
 
-![image](atom_one_light.png)
+![Screenshot](/screenshots/high-ocean.png)
 
-`ayu_light`
+### High Voltage Highway
 
-![image](ayu_light.png)
+![Screenshot](/screenshots/high-voltage-highway.png)
 
-`Belafonte Day`
+### Highway
 
-![image](belafonte_day.png)
+![Screenshot](/screenshots/highway.png)
 
-`BlulocoLight`
+### Hipster Green
 
-![image](bluloco_light.png)
+![Screenshot](/screenshots/hipster-green.png)
 
-`Breadog`
+### Hivacruz
 
-![image](breadog.png)
+![Screenshot](/screenshots/hivacruz.png)
 
-`catppuccin-latte`
+### Hmong Batik (Dark)
 
-![image](catppuccin-latte.png)
+![Screenshot](/screenshots/hmong-batik-dark.png)
 
-`CLRS`
+### HN After Dark
 
-![image](clrs.png)
+![Screenshot](/screenshots/hn-after-dark.png)
 
-`coffee_theme`
+### Hocus Pocus
 
-![image](Coffee.png)
+![Screenshot](/screenshots/hocus-pocus.png)
 
-`dayfox`
+### Holi Night
 
-![image](dayfox.png)
+![Screenshot](/screenshots/holi-night.png)
 
-`Everforest Light - Med`
+### Homebrew
 
-![image](everforest_light_med.png)
+![Screenshot](/screenshots/homebrew.png)
 
-`farmhouse-light`
+### Hopscotch.256
 
-![image](farmhouse-light.png)
+![Screenshot](/screenshots/hopscotch256.png)
 
-`flexoki-light`
+### Hopscotch
 
-![image](flexoki-light.png)
+![Screenshot](/screenshots/hopscotch.png)
 
-`GitHub-Light-Colorblind`
+### Horizon
 
-![image](github-light-colorblind.png)
+![Screenshot](/screenshots/horizon.png)
 
-`GitHub-Light-Default`
+### Hot Dog Stand
 
-![image](github-light-default.png)
+![Screenshot](/screenshots/hot-dog-stand.png)
 
-`GitHub-Light-High-Contrast`
+### Hurtado
 
-![image](github-light-high-contrast.png)
+![Screenshot](/screenshots/hurtado.png)
 
-`Github`
+### Hybrid
 
-![image](github.png)
+![Screenshot](/screenshots/hybrid.png)
 
-`GitLab-Light`
+### Hyper
 
-![image](git_lab-light.png)
+![Screenshot](/screenshots/hyper.png)
 
-`GruvboxLight`
+### Hysterical Frequency
 
-![image](gruvbox_light.png)
+![Screenshot](/screenshots/hysterical-frequency.png)
 
-`GruvboxLightHard`
+### IBM 5153 CGA (Black)
 
-![image](gruvbox_light_hard.png)
+![Screenshot](/screenshots/ibm-5153-cga-black.png)
 
-`Havn Daggry`
+### IBM 5153 CGA
 
-![image](havn_daggry.png)
+![Screenshot](/screenshots/ibm-5153-cga.png)
 
-`Horizon-Bright`
+### IC Green PPL
 
-![image](horizon-bright.png)
+![Screenshot](/screenshots/ic-green-ppl.png)
 
-`iceberg-light`
+### IC Orange PPL
 
-![image](iceberg-light.png)
+![Screenshot](/screenshots/ic-orange-ppl.png)
 
-`iTerm2 Light Background`
+### Iceberg Dark
 
-![image](iterm2-light-background.png)
+![Screenshot](/screenshots/iceberg-dark.png)
 
-`iTerm2 Solarized Light`
+### Idea
 
-![image](iterm2-solarized-light.png)
+![Screenshot](/screenshots/idea.png)
 
-`iTerm2 Tango Light`
+### Idle Toes
 
-![image](iterm2-tango-light.png)
+![Screenshot](/screenshots/idle-toes.png)
 
-`LightOwl`
+### iglass Dark
 
-![image](light_owl.png)
+![Screenshot](/screenshots/iglass-dark.png)
 
-`Man Page`
+### Inkstone
 
-![image](man_page.png)
+![Screenshot](/screenshots/inkstone.png)
 
-`Material`
+### IR Black
 
-![image](material.png)
+![Screenshot](/screenshots/ir-black.png)
 
-`Melange_light`
+### IRIX Console
 
-![image](melange_light.png)
+![Screenshot](/screenshots/irix-console.png)
 
-`Monokai Pro Light Sun`
+### IRIX Terminal
 
-![image](monokai_pro_light_sun.png)
+![Screenshot](/screenshots/irix-terminal.png)
 
-`Monokai Pro Light`
+### Isocon Dark
 
-![image](monokai_pro_light.png)
+![Screenshot](/screenshots/isocon-dark.png)
 
-`neobones_light`
+### iTerm2 Dark Background
 
-![image](neobones_light.png)
+![Screenshot](/screenshots/iterm2-dark-background.png)
 
-`Night Owlish Light`
+### iTerm2 Default
 
-![image](night_owlish_light.png)
+![Screenshot](/screenshots/iterm2-default.png)
 
-`nord-light`
+### iTerm2 Pastel Dark Background
 
-![image](nord_light.png)
+![Screenshot](/screenshots/iterm2-pastel-dark-background.png)
 
-`Novel`
+### iTerm2 Smoooooth
 
-![image](novel.png)
+![Screenshot](/screenshots/iterm2-smoooooth.png)
 
-`NvimLight`
+### iTerm2 Solarized Dark
 
-![image](NvimLight.png)
+![Screenshot](/screenshots/iterm2-solarized-dark.png)
 
-`One Double Light`
+### iTerm2 Tango Dark
 
-![image](one_double_light.png)
+![Screenshot](/screenshots/iterm2-tango-dark.png)
 
-`OneHalfLight`
+### Jack O' Lantern
 
-![image](onehalflight.png)
+![Screenshot](/screenshots/jack-o-lantern.png)
 
-`PencilLight`
+### Jackie Brown
 
-![image](pencil_light.png)
+![Screenshot](/screenshots/jackie-brown.png)
 
-`Piatto Light`
+### Japanesque
 
-![image](piatto_light.png)
+![Screenshot](/screenshots/japanesque.png)
 
-`primary`
+### Jellybeans
 
-![image](primary.png)
+![Screenshot](/screenshots/jellybeans.png)
 
-`Pro Light`
+### JetBrains Darcula
 
-![image](pro_light.png)
+![Screenshot](/screenshots/jetbrains-darcula.png)
 
-`Raycast_Light`
+### JetBrains Islands Dark
 
-![image](raycast_light.png)
+![Screenshot](/screenshots/jetbrains-islands-dark.png)
 
-`rose-pine-dawn`
+### Jubi
 
-![image](rose-pine-dawn.png)
+![Screenshot](/screenshots/jubi.png)
 
-`selenized-light`
+### Jump Start
 
-![image](selenized-light.png)
+![Screenshot](/screenshots/jump-start.png)
 
-`seoulbones_light`
+### Jute Espresso
 
-![image](seoulbones_light.png)
+![Screenshot](/screenshots/jute-espresso.png)
 
-`Spring`
+### Kalaallisuut Qernertoq (Dark)
 
-![image](spring.png)
+![Screenshot](/screenshots/kalaallisuut-qernertoq-dark.png)
 
-`Tango Adapted`
+### Kalamkari Indigo (Dark)
 
-![image](tango_adapted.png)
+![Screenshot](/screenshots/kalamkari-indigo-dark.png)
 
-`Tango Half Adapted`
+### Kanagawa Dragon
 
-![image](tango_half_adapted.png)
+![Screenshot](/screenshots/kanagawa-dragon.png)
 
-`Terminal Basic`
+### Kanagawa Wave
 
-![image](terminal_basic.png)
+![Screenshot](/screenshots/kanagawa-wave.png)
 
-`Tinacious Design (Light)`
+### Kanagawabones
 
-![image](tinacious_design_light.png)
+![Screenshot](/screenshots/kanagawabones.png)
 
-`tokyonight-day`
+### Kanso Ink
 
-![image](tokyonight-day.png)
+![Screenshot](/screenshots/kanso-ink.png)
 
-`Tomorrow`
+### Kanso Mist
 
-![image](tomorrow.png)
+![Screenshot](/screenshots/kanso-mist.png)
 
-`Unikitty`
+### Kanso Zen
 
-![image](unikitty.png)
+![Screenshot](/screenshots/kanso-zen.png)
 
-`vimbones`
+### Karasu Night
 
-![image](vimbones.png)
+![Screenshot](/screenshots/karasu-night.png)
 
-`Violet Light`
+### Karawang Industrial
 
-![image](violet_light.png)
+![Screenshot](/screenshots/karawang-industrial.png)
 
-`xcodelight`
+### Karawang Sanggabuana
 
-![image](xcodelight.png)
+![Screenshot](/screenshots/karawang-sanggabuana.png)
 
-`xcodelighthc`
+### Karazuri Umi
 
-![image](xcodelighthc.png)
+![Screenshot](/screenshots/karazuri-umi.png)
 
-`zenbones`
+### Karazuri Yoru
 
-![image](zenbones.png)
+![Screenshot](/screenshots/karazuri-yoru.png)
 
-`zenbones_light`
+### Karma Dark Dimmed
 
-![image](zenbones_light.png)
+![Screenshot](/screenshots/karma-dark-dimmed.png)
 
-`zenwritten_light`
+### Karma Dark HC
 
-![image](zenwritten_light.png)
+![Screenshot](/screenshots/karma-dark-hc.png)
+
+### Karma Dark
+
+![Screenshot](/screenshots/karma-dark.png)
+
+### Kashmir Nights
+
+![Screenshot](/screenshots/kashmir-nights.png)
+
+### Kashubia Zemia (Dark)
+
+![Screenshot](/screenshots/kashubia-zemia-dark.png)
+
+### Kente Cadence
+
+![Screenshot](/screenshots/kente-cadence.png)
+
+### Kerala Backwaters (Dark)
+
+![Screenshot](/screenshots/kerala-backwaters-dark.png)
+
+### Keys Ocean Sunset HC
+
+![Screenshot](/screenshots/keys-ocean-sunset-hc.png)
+
+### Keys Ocean Sunset
+
+![Screenshot](/screenshots/keys-ocean-sunset.png)
+
+### Kibble
+
+![Screenshot](/screenshots/kibble.png)
+
+### Kinara Glow
+
+![Screenshot](/screenshots/kinara-glow.png)
+
+### Kitty Default
+
+![Screenshot](/screenshots/kitty-default.png)
+
+### Kitty Low Contrast
+
+![Screenshot](/screenshots/kitty-low-contrast.png)
+
+### KIZZ
+
+![Screenshot](/screenshots/kizz.png)
+
+### Klein Void
+
+![Screenshot](/screenshots/klein-void.png)
+
+### Knafeh
+
+![Screenshot](/screenshots/knafeh.png)
+
+### Knurl Brass Dark
+
+![Screenshot](/screenshots/knurl-brass-dark.png)
+
+### Knurl Enamel Dark
+
+![Screenshot](/screenshots/knurl-enamel-dark.png)
+
+### Knurl Patina Dark
+
+![Screenshot](/screenshots/knurl-patina-dark.png)
+
+### Knurl Poster Dark
+
+![Screenshot](/screenshots/knurl-poster-dark.png)
+
+### Kolorit
+
+![Screenshot](/screenshots/kolorit.png)
+
+### Konsolas
+
+![Screenshot](/screenshots/konsolas.png)
+
+### Kujichagulia
+
+![Screenshot](/screenshots/kujichagulia.png)
+
+### Kurayami Original
+
+![Screenshot](/screenshots/kurayami-original.png)
+
+### Kurokula
+
+![Screenshot](/screenshots/kurokula.png)
+
+### Kwyjibo
+
+![Screenshot](/screenshots/kwyjibo.png)
+
+### Lab Fox
+
+![Screenshot](/screenshots/lab-fox.png)
+
+### Las Posadas Lanterns
+
+![Screenshot](/screenshots/las-posadas-lanterns.png)
+
+### Laser
+
+![Screenshot](/screenshots/laser.png)
+
+### Last Broadcast
+
+![Screenshot](/screenshots/last-broadcast.png)
+
+### Last Save of the Year
+
+![Screenshot](/screenshots/last-save-of-the-year.png)
+
+### Later This Evening
+
+![Screenshot](/screenshots/later-this-evening.png)
+
+### Laughing Loon
+
+![Screenshot](/screenshots/laughing-loon.png)
+
+### Lavandula
+
+![Screenshot](/screenshots/lavandula.png)
+
+### Lemon Graphite
+
+![Screenshot](/screenshots/lemon-graphite.png)
+
+### Liquid Carbon Transparent
+
+![Screenshot](/screenshots/liquid-carbon-transparent.png)
+
+### Liquid Carbon
+
+![Screenshot](/screenshots/liquid-carbon.png)
+
+### Lit Cell
+
+![Screenshot](/screenshots/lit-cell.png)
+
+### London Bonfire Night
+
+![Screenshot](/screenshots/london-bonfire-night.png)
+
+### London Embankment Dusk
+
+![Screenshot](/screenshots/london-embankment-dusk.png)
+
+### London Soho Night
+
+![Screenshot](/screenshots/london-soho-night.png)
+
+### Longest Night
+
+![Screenshot](/screenshots/longest-night.png)
+
+### Lovelace
+
+![Screenshot](/screenshots/lovelace.png)
+
+### Lucky Thirteen Hundred
+
+![Screenshot](/screenshots/lucky-thirteen-hundred.png)
+
+### Lumina Aurora Dark
+
+![Screenshot](/screenshots/lumina-aurora-dark.png)
+
+### Lumina Canopy Dark
+
+![Screenshot](/screenshots/lumina-canopy-dark.png)
+
+### Lumina Cherenkov Dark
+
+![Screenshot](/screenshots/lumina-cherenkov-dark.png)
+
+### Lumina Dusk Dark
+
+![Screenshot](/screenshots/lumina-dusk-dark.png)
+
+### Lumina Ember Dark
+
+![Screenshot](/screenshots/lumina-ember-dark.png)
+
+### Lumina Espresso Dark
+
+![Screenshot](/screenshots/lumina-espresso-dark.png)
+
+### Lumina Harbor Dark
+
+![Screenshot](/screenshots/lumina-harbor-dark.png)
+
+### Lumina Lagoon Dark
+
+![Screenshot](/screenshots/lumina-lagoon-dark.png)
+
+### Lumina Nebula Dark
+
+![Screenshot](/screenshots/lumina-nebula-dark.png)
+
+### Lumina Olive Dark
+
+![Screenshot](/screenshots/lumina-olive-dark.png)
+
+### Lumina Oxblood Dark
+
+![Screenshot](/screenshots/lumina-oxblood-dark.png)
+
+### Lumina Parchment Dark
+
+![Screenshot](/screenshots/lumina-parchment-dark.png)
+
+### Lumina Polaire Dark
+
+![Screenshot](/screenshots/lumina-polaire-dark.png)
+
+### Lumina Quartz Dark
+
+![Screenshot](/screenshots/lumina-quartz-dark.png)
+
+### Lumina Rayleigh Dark
+
+![Screenshot](/screenshots/lumina-rayleigh-dark.png)
+
+### Lumina Vitrail Dark
+
+![Screenshot](/screenshots/lumina-vitrail-dark.png)
+
+### Madman's Diary
+
+![Screenshot](/screenshots/madmans-diary.png)
+
+### Malachite Moon
+
+![Screenshot](/screenshots/malachite-moon.png)
+
+### Maple Glaze
+
+![Screenshot](/screenshots/maple-glaze.png)
+
+### Maple Jute
+
+![Screenshot](/screenshots/maple-jute.png)
+
+### Maramureș Zadie (Dark)
+
+![Screenshot](/screenshots/maramures-zadie-dark.png)
+
+### Mariana
+
+![Screenshot](/screenshots/mariana.png)
+
+### Material Dark
+
+![Screenshot](/screenshots/material-dark.png)
+
+### Material Darker
+
+![Screenshot](/screenshots/material-darker.png)
+
+### Material Design Colors
+
+![Screenshot](/screenshots/material-design-colors.png)
+
+### Material Ocean
+
+![Screenshot](/screenshots/material-ocean.png)
+
+### Mathias
+
+![Screenshot](/screenshots/mathias.png)
+
+### Matrix
+
+![Screenshot](/screenshots/matrix.png)
+
+### Matte Black
+
+![Screenshot](/screenshots/matte-black.png)
+
+### Maya Corte (Dark)
+
+![Screenshot](/screenshots/maya-corte-dark.png)
+
+### Mayflower
+
+![Screenshot](/screenshots/mayflower.png)
+
+### Medallion
+
+![Screenshot](/screenshots/medallion.png)
+
+### Melange Dark
+
+![Screenshot](/screenshots/melange-dark.png)
+
+### Mellifluous
+
+![Screenshot](/screenshots/mellifluous.png)
+
+### Mellow
+
+![Screenshot](/screenshots/mellow.png)
+
+### Merino Dark
+
+![Screenshot](/screenshots/merino-dark.png)
+
+### Mesa Blue
+
+![Screenshot](/screenshots/mesa-blue.png)
+
+### Mesa Twilight
+
+![Screenshot](/screenshots/mesa-twilight.png)
+
+### Mesila One
+
+![Screenshot](/screenshots/mesila-one.png)
+
+### Miami Heat
+
+![Screenshot](/screenshots/miami-heat.png)
+
+### Miasma
+
+![Screenshot](/screenshots/miasma.png)
+
+### Micro Ventures
+
+![Screenshot](/screenshots/micro-ventures.png)
+
+### Midnight Arcade
+
+![Screenshot](/screenshots/midnight-arcade.png)
+
+### Midnight Commit
+
+![Screenshot](/screenshots/midnight-commit.png)
+
+### Midnight In Mojave
+
+![Screenshot](/screenshots/midnight-in-mojave.png)
+
+### Midnight Rambler
+
+![Screenshot](/screenshots/midnight-rambler.png)
+
+### Midnight Tundra
+
+![Screenshot](/screenshots/midnight-tundra.png)
+
+### Midwinter Moss
+
+![Screenshot](/screenshots/midwinter-moss.png)
+
+### Mindcrime
+
+![Screenshot](/screenshots/mindcrime.png)
+
+### Mirage
+
+![Screenshot](/screenshots/mirage.png)
+
+### Misterioso
+
+![Screenshot](/screenshots/misterioso.png)
+
+### mistpine
+
+![Screenshot](/screenshots/mistpine.png)
+
+### Modus Vivendi Deuteranopia
+
+![Screenshot](/screenshots/modus-vivendi-deuteranopia.png)
+
+### Modus Vivendi Tinted
+
+![Screenshot](/screenshots/modus-vivendi-tinted.png)
+
+### Modus Vivendi Tritanopia
+
+![Screenshot](/screenshots/modus-vivendi-tritanopia.png)
+
+### Modus Vivendi
+
+![Screenshot](/screenshots/modus-vivendi.png)
+
+### Molokai
+
+![Screenshot](/screenshots/molokai.png)
+
+### Molten Core
+
+![Screenshot](/screenshots/molten-core.png)
+
+### Mona Lisa
+
+![Screenshot](/screenshots/mona-lisa.png)
+
+### Monet — Brume
+
+![Screenshot](/screenshots/monet----brume.png)
+
+### Monet — Crépuscule
+
+![Screenshot](/screenshots/monet----crepuscule.png)
+
+### Monet — Effet du Matin
+
+![Screenshot](/screenshots/monet----effet-du-matin.png)
+
+### Monet — Nymphéas
+
+![Screenshot](/screenshots/monet----nympheas.png)
+
+### Monet — Soleil Couchant
+
+![Screenshot](/screenshots/monet----soleil-couchant.png)
+
+### Monokai Classic
+
+![Screenshot](/screenshots/monokai-classic.png)
+
+### Monokai Pro Machine
+
+![Screenshot](/screenshots/monokai-pro-machine.png)
+
+### Monokai Pro Octagon
+
+![Screenshot](/screenshots/monokai-pro-octagon.png)
+
+### Monokai Pro Ristretto
+
+![Screenshot](/screenshots/monokai-pro-ristretto.png)
+
+### Monokai Pro Spectrum
+
+![Screenshot](/screenshots/monokai-pro-spectrum.png)
+
+### Monokai Pro
+
+![Screenshot](/screenshots/monokai-pro.png)
+
+### Monokai Remastered
+
+![Screenshot](/screenshots/monokai-remastered.png)
+
+### Monokai Soda
+
+![Screenshot](/screenshots/monokai-soda.png)
+
+### Monokai SublimeText
+
+![Screenshot](/screenshots/monokai-sublimetext.png)
+
+### Monokai Vivid
+
+![Screenshot](/screenshots/monokai-vivid.png)
+
+### Monospace Dark
+
+![Screenshot](/screenshots/monospace-dark.png)
+
+### Monsoon Mesa
+
+![Screenshot](/screenshots/monsoon-mesa.png)
+
+### Monster Mash
+
+![Screenshot](/screenshots/monster-mash.png)
+
+### Moonfly
+
+![Screenshot](/screenshots/moonfly.png)
+
+### Moonlit Graphite
+
+![Screenshot](/screenshots/moonlit-graphite.png)
+
+### Morocco Majorelle (Dark)
+
+![Screenshot](/screenshots/morocco-majorelle-dark.png)
+
+### Morocco Marrakech (Dark)
+
+![Screenshot](/screenshots/morocco-marrakech-dark.png)
+
+### Morocco Zellige (Dark)
+
+![Screenshot](/screenshots/morocco-zellige-dark.png)
+
+### Morpheus
+
+![Screenshot](/screenshots/morpheus.png)
+
+### Moss & Ember
+
+![Screenshot](/screenshots/moss--ember.png)
+
+### Moss Rose
+
+![Screenshot](/screenshots/moss-rose.png)
+
+### Mosslight
+
+![Screenshot](/screenshots/mosslight.png)
+
+### Motel Vacancy
+
+![Screenshot](/screenshots/motel-vacancy.png)
+
+### Mouse
+
+![Screenshot](/screenshots/mouse.png)
+
+### Moving Signals
+
+![Screenshot](/screenshots/moving-signals.png)
+
+### Mudhif Qir (Dark)
+
+![Screenshot](/screenshots/mudhif-qir-dark.png)
+
+### Mughal Night
+
+![Screenshot](/screenshots/mughal-night.png)
+
+### Mulberry Room
+
+![Screenshot](/screenshots/mulberry-room.png)
+
+### Mulberry Static
+
+![Screenshot](/screenshots/mulberry-static.png)
+
+### N0Tch2K
+
+![Screenshot](/screenshots/n0tch2k.png)
+
+### Nachtschicht
+
+![Screenshot](/screenshots/nachtschicht.png)
+
+### Ndebele Nzima (Dark)
+
+![Screenshot](/screenshots/ndebele-nzima-dark.png)
+
+### Nebuchadnezzar
+
+![Screenshot](/screenshots/nebuchadnezzar.png)
+
+### Nebula Drift
+
+![Screenshot](/screenshots/nebula-drift.png)
+
+### Neo
+
+![Screenshot](/screenshots/neo.png)
+
+### Neobones Dark
+
+![Screenshot](/screenshots/neobones-dark.png)
+
+### Neon Analog
+
+![Screenshot](/screenshots/neon-analog.png)
+
+### Neon Arcade
+
+![Screenshot](/screenshots/neon-arcade.png)
+
+### Neon Purple
+
+![Screenshot](/screenshots/neon-purple.png)
+
+### Neon Raincheck
+
+![Screenshot](/screenshots/neon-raincheck.png)
+
+### Neon Raincheck: After Hours
+
+![Screenshot](/screenshots/neon-raincheck-after-hours.png)
+
+### Neon
+
+![Screenshot](/screenshots/neon.png)
+
+### Neopolitan
+
+![Screenshot](/screenshots/neopolitan.png)
+
+### Nephrite Forest
+
+![Screenshot](/screenshots/nephrite-forest.png)
+
+### Nephrite Jade
+
+![Screenshot](/screenshots/nephrite-jade.png)
+
+### Neutron
+
+![Screenshot](/screenshots/neutron.png)
+
+### Nia by Night
+
+![Screenshot](/screenshots/nia-by-night.png)
+
+### Night Lion V1
+
+![Screenshot](/screenshots/night-lion-v1.png)
+
+### Night Lion V2
+
+![Screenshot](/screenshots/night-lion-v2.png)
+
+### Night Owl
+
+![Screenshot](/screenshots/night-owl.png)
+
+### Night Pharmacy
+
+![Screenshot](/screenshots/night-pharmacy.png)
+
+### Nightfall
+
+![Screenshot](/screenshots/nightfall.png)
+
+### Nightfox
+
+![Screenshot](/screenshots/nightfox.png)
+
+### Nightjar
+
+![Screenshot](/screenshots/nightjar.png)
+
+### Niji
+
+![Screenshot](/screenshots/niji.png)
+
+### No Clown Fiesta
+
+![Screenshot](/screenshots/no-clown-fiesta.png)
+
+### Noctis Azureus
+
+![Screenshot](/screenshots/noctis-azureus.png)
+
+### Noctis Bordo
+
+![Screenshot](/screenshots/noctis-bordo.png)
+
+### Noctis Minimus
+
+![Screenshot](/screenshots/noctis-minimus.png)
+
+### Noctis Obscuro
+
+![Screenshot](/screenshots/noctis-obscuro.png)
+
+### Noctis Sereno
+
+![Screenshot](/screenshots/noctis-sereno.png)
+
+### Noctis Uva
+
+![Screenshot](/screenshots/noctis-uva.png)
+
+### Noctis Viola
+
+![Screenshot](/screenshots/noctis-viola.png)
+
+### Noctis
+
+![Screenshot](/screenshots/noctis.png)
+
+### Nocturnal Winter
+
+![Screenshot](/screenshots/nocturnal-winter.png)
+
+### Nord Wave
+
+![Screenshot](/screenshots/nord-wave.png)
+
+### Nord
+
+![Screenshot](/screenshots/nord.png)
+
+### Nordfox
+
+![Screenshot](/screenshots/nordfox.png)
+
+### Northstar
+
+![Screenshot](/screenshots/northstar.png)
+
+### NOTT Nótt
+
+![Screenshot](/screenshots/nott-nott.png)
+
+### NOTT Rökkr
+
+![Screenshot](/screenshots/nott-rokkr.png)
+
+### November Night
+
+![Screenshot](/screenshots/november-night.png)
+
+### novmbr
+
+![Screenshot](/screenshots/novmbr.png)
+
+### Numbers Station
+
+![Screenshot](/screenshots/numbers-station.png)
+
+### Numix Dark
+
+![Screenshot](/screenshots/numix-dark.png)
+
+### Nvim Dark
+
+![Screenshot](/screenshots/nvim-dark.png)
+
+### Obsidian Afterhours
+
+![Screenshot](/screenshots/obsidian-afterhours.png)
+
+### Obsidian
+
+![Screenshot](/screenshots/obsidian.png)
+
+### Obsurdian
+
+![Screenshot](/screenshots/obsurdian.png)
+
+### Ocean
+
+![Screenshot](/screenshots/ocean.png)
+
+### Oceanic Material
+
+![Screenshot](/screenshots/oceanic-material.png)
+
+### Oceanic Next
+
+![Screenshot](/screenshots/oceanic-next.png)
+
+### Ocotillo
+
+![Screenshot](/screenshots/ocotillo.png)
+
+### Olive Grove
+
+![Screenshot](/screenshots/olive-grove.png)
+
+### Ollie
+
+![Screenshot](/screenshots/ollie.png)
+
+### One Dark Classic - Cool
+
+![Screenshot](/screenshots/one-dark-classic---cool.png)
+
+### One Dark Classic - Dark
+
+![Screenshot](/screenshots/one-dark-classic---dark.png)
+
+### One Dark Classic - Darker
+
+![Screenshot](/screenshots/one-dark-classic---darker.png)
+
+### One Dark Classic - Deep
+
+![Screenshot](/screenshots/one-dark-classic---deep.png)
+
+### One Dark Classic - Warm
+
+![Screenshot](/screenshots/one-dark-classic---warm.png)
+
+### One Dark Classic - Warmer
+
+![Screenshot](/screenshots/one-dark-classic---warmer.png)
+
+### One Dark Two
+
+![Screenshot](/screenshots/one-dark-two.png)
+
+### One Double Dark
+
+![Screenshot](/screenshots/one-double-dark.png)
+
+### One Half Dark
+
+![Screenshot](/screenshots/one-half-dark.png)
+
+### OneDark-Pro
+
+![Screenshot](/screenshots/onedark-pro.png)
+
+### Onenord
+
+![Screenshot](/screenshots/onenord.png)
+
+### Opaline
+
+![Screenshot](/screenshots/opaline.png)
+
+### OpenCode Dark
+
+![Screenshot](/screenshots/opencode-dark.png)
+
+### Operator Mono Dark
+
+![Screenshot](/screenshots/operator-mono-dark.png)
+
+### Outrun Electric
+
+![Screenshot](/screenshots/outrun-electric.png)
+
+### Overnight Slumber
+
+![Screenshot](/screenshots/overnight-slumber.png)
+
+### Overprint Night
+
+![Screenshot](/screenshots/overprint-night.png)
+
+### owl
+
+![Screenshot](/screenshots/owl.png)
+
+### Oxblood
+
+![Screenshot](/screenshots/oxblood.png)
+
+### Oxide
+
+![Screenshot](/screenshots/oxide.png)
+
+### Oxocarbon Grey
+
+![Screenshot](/screenshots/oxocarbon-grey.png)
+
+### Oxocarbon
+
+![Screenshot](/screenshots/oxocarbon.png)
+
+### Ozz's Blizzard
+
+![Screenshot](/screenshots/ozzs-blizzard.png)
+
+### Painted Desert
+
+![Screenshot](/screenshots/painted-desert.png)
+
+### Pale Night Hc
+
+![Screenshot](/screenshots/pale-night-hc.png)
+
+### Pandora
+
+![Screenshot](/screenshots/pandora.png)
+
+### Paper Crane: Midnight Ink
+
+![Screenshot](/screenshots/paper-crane-midnight-ink.png)
+
+### Paraiso Dark
+
+![Screenshot](/screenshots/paraiso-dark.png)
+
+### Paranoid Circuit
+
+![Screenshot](/screenshots/paranoid-circuit.png)
+
+### Patina Dark Soft
+
+![Screenshot](/screenshots/patina-dark-soft.png)
+
+### Patina Dark
+
+![Screenshot](/screenshots/patina-dark.png)
+
+### Patina Moss
+
+![Screenshot](/screenshots/patina-moss.png)
+
+### Patina
+
+![Screenshot](/screenshots/patina.png)
+
+### Paul Millr
+
+![Screenshot](/screenshots/paul-millr.png)
+
+### Peacock Soirée
+
+![Screenshot](/screenshots/peacock-soiree.png)
+
+### Pecan Pie
+
+![Screenshot](/screenshots/pecan-pie.png)
+
+### Pelton — Ahmi in Egypt
+
+![Screenshot](/screenshots/pelton----ahmi-in-egypt.png)
+
+### Pelton — Messengers
+
+![Screenshot](/screenshots/pelton----messengers.png)
+
+### Pelton — Orbits
+
+![Screenshot](/screenshots/pelton----orbits.png)
+
+### Pelton — Sea Change
+
+![Screenshot](/screenshots/pelton----sea-change.png)
+
+### Pelton — Tall Ginger
+
+![Screenshot](/screenshots/pelton----tall-ginger.png)
+
+### Pencil Dark
+
+![Screenshot](/screenshots/pencil-dark.png)
+
+### Penumbra Dark (Semantic 6)
+
+![Screenshot](/screenshots/penumbra-dark-semantic-6.png)
+
+### Penumbra Dark+ (Semantic 6)
+
+![Screenshot](/screenshots/penumbra-dark-semantic-6.png)
+
+### Penumbra Dark++ (Semantic 6)
+
+![Screenshot](/screenshots/penumbra-dark-semantic-6.png)
+
+### Penumbra Dark++
+
+![Screenshot](/screenshots/penumbra-dark.png)
+
+### Penumbra Dark+
+
+![Screenshot](/screenshots/penumbra-dark.png)
+
+### Penumbra Dark
+
+![Screenshot](/screenshots/penumbra-dark.png)
+
+### Peppermint
+
+![Screenshot](/screenshots/peppermint.png)
+
+### Peru Kulli (Dark)
+
+![Screenshot](/screenshots/peru-kulli-dark.png)
+
+### Peru Puka (Dark)
+
+![Screenshot](/screenshots/peru-puka-dark.png)
+
+### Petal & Flint
+
+![Screenshot](/screenshots/petal--flint.png)
+
+### Petrified
+
+![Screenshot](/screenshots/petrified.png)
+
+### Petrol Hours
+
+![Screenshot](/screenshots/petrol-hours.png)
+
+### Petrol Lagoon
+
+![Screenshot](/screenshots/petrol-lagoon.png)
+
+### Phala Green Dark
+
+![Screenshot](/screenshots/phala-green-dark.png)
+
+### Pharaoh's Voltage
+
+![Screenshot](/screenshots/pharaohs-voltage.png)
+
+### Phosglow
+
+![Screenshot](/screenshots/phosglow.png)
+
+### Pierre Dark
+
+![Screenshot](/screenshots/pierre-dark.png)
+
+### Pigment Ink
+
+![Screenshot](/screenshots/pigment-ink.png)
+
+### Pilgrim Hat
+
+![Screenshot](/screenshots/pilgrim-hat.png)
+
+### Pissed Off Pancakes
+
+![Screenshot](/screenshots/pissed-off-pancakes.png)
+
+### Pnevma
+
+![Screenshot](/screenshots/pnevma.png)
+
+### Podhale Kłobuk (Dark)
+
+![Screenshot](/screenshots/podhale-klobuk-dark.png)
+
+### Poimandres Darker
+
+![Screenshot](/screenshots/poimandres-darker.png)
+
+### Poimandres Storm
+
+![Screenshot](/screenshots/poimandres-storm.png)
+
+### Poimandres
+
+![Screenshot](/screenshots/poimandres.png)
+
+### Poison Apple
+
+![Screenshot](/screenshots/poison-apple.png)
+
+### Poltergeist
+
+![Screenshot](/screenshots/poltergeist.png)
+
+### Popping And Locking
+
+![Screenshot](/screenshots/popping-and-locking.png)
+
+### Possessed Toaster
+
+![Screenshot](/screenshots/possessed-toaster.png)
+
+### Powershell
+
+![Screenshot](/screenshots/powershell.png)
+
+### Presents Tense
+
+![Screenshot](/screenshots/presents-tense.png)
+
+### Prickly Pear
+
+![Screenshot](/screenshots/prickly-pear.png)
+
+### Prince of Barkness
+
+![Screenshot](/screenshots/prince-of-barkness.png)
+
+### Prince of Darkness
+
+![Screenshot](/screenshots/prince-of-darkness.png)
+
+### Prism
+
+![Screenshot](/screenshots/prism.png)
+
+### Prismatica
+
+![Screenshot](/screenshots/prismatica.png)
+
+### Pro
+
+![Screenshot](/screenshots/pro.png)
+
+### Pueblo Night
+
+![Screenshot](/screenshots/pueblo-night.png)
+
+### Pumpkin Patch
+
+![Screenshot](/screenshots/pumpkin-patch.png)
+
+### Pumpkin Pie
+
+![Screenshot](/screenshots/pumpkin-pie.png)
+
+### Pumpkin Spice
+
+![Screenshot](/screenshots/pumpkin-spice.png)
+
+### Punjab Phulkari (Dark)
+
+![Screenshot](/screenshots/punjab-phulkari-dark.png)
+
+### Puppet's Master
+
+![Screenshot](/screenshots/puppets-master.png)
+
+### Purple Portal
+
+![Screenshot](/screenshots/purple-portal.png)
+
+### Purple Rain
+
+![Screenshot](/screenshots/purple-rain.png)
+
+### Purplepeter
+
+![Screenshot](/screenshots/purplepeter.png)
+
+### Pyrokai
+
+![Screenshot](/screenshots/pyrokai.png)
+
+### Quiet Momentum
+
+![Screenshot](/screenshots/quiet-momentum.png)
+
+### RadicalReborn
+
+![Screenshot](/screenshots/radicalreborn.png)
+
+### Rain on Zinc
+
+![Screenshot](/screenshots/rain-on-zinc.png)
+
+### Rainbows and Unicorns Arcade
+
+![Screenshot](/screenshots/rainbows-and-unicorns-arcade.png)
+
+### Rainbows and Unicorns Den
+
+![Screenshot](/screenshots/rainbows-and-unicorns-den.png)
+
+### Rainbows and Unicorns EGA 85
+
+![Screenshot](/screenshots/rainbows-and-unicorns-ega-85.png)
+
+### Rainbows and Unicorns Mane
+
+![Screenshot](/screenshots/rainbows-and-unicorns-mane.png)
+
+### Rainbows and Unicorns Miami
+
+![Screenshot](/screenshots/rainbows-and-unicorns-miami.png)
+
+### Rainbows and Unicorns Sorbet
+
+![Screenshot](/screenshots/rainbows-and-unicorns-sorbet.png)
+
+### Rainbows and Unicorns VHS
+
+![Screenshot](/screenshots/rainbows-and-unicorns-vhs.png)
+
+### Rainbows and Unicorns Workbench
+
+![Screenshot](/screenshots/rainbows-and-unicorns-workbench.png)
+
+### Rainbows and Unicorns
+
+![Screenshot](/screenshots/rainbows-and-unicorns.png)
+
+### Rajasthan Blue City (Dark)
+
+![Screenshot](/screenshots/rajasthan-blue-city-dark.png)
+
+### Rapture
+
+![Screenshot](/screenshots/rapture.png)
+
+### Raycast Dark
+
+![Screenshot](/screenshots/raycast-dark.png)
+
+### Rebecca
+
+![Screenshot](/screenshots/rebecca.png)
+
+### Red Alert
+
+![Screenshot](/screenshots/red-alert.png)
+
+### Red Pill
+
+![Screenshot](/screenshots/red-pill.png)
+
+### Red Planet
+
+![Screenshot](/screenshots/red-planet.png)
+
+### Red Rock
+
+![Screenshot](/screenshots/red-rock.png)
+
+### Red Sands
+
+![Screenshot](/screenshots/red-sands.png)
+
+### Relaxed
+
+![Screenshot](/screenshots/relaxed.png)
+
+### Retro Legends
+
+![Screenshot](/screenshots/retro-legends.png)
+
+### Retro
+
+![Screenshot](/screenshots/retro.png)
+
+### Rhoads Insipired
+
+![Screenshot](/screenshots/rhoads-insipired.png)
+
+### Rhoads Legacy
+
+![Screenshot](/screenshots/rhoads-legacy.png)
+
+### Rhoads RR Black
+
+![Screenshot](/screenshots/rhoads-rr-black.png)
+
+### Rhoads Tribute
+
+![Screenshot](/screenshots/rhoads-tribute.png)
+
+### Ribbon & Return
+
+![Screenshot](/screenshots/ribbon--return.png)
+
+### Ride the Current
+
+![Screenshot](/screenshots/ride-the-current.png)
+
+### Riley — Cataract
+
+![Screenshot](/screenshots/riley----cataract.png)
+
+### Riley — Fall
+
+![Screenshot](/screenshots/riley----fall.png)
+
+### Riley — Ka
+
+![Screenshot](/screenshots/riley----ka.png)
+
+### Riley — Nataraja
+
+![Screenshot](/screenshots/riley----nataraja.png)
+
+### Riley — To a Summer's Day
+
+![Screenshot](/screenshots/riley----to-a-summers-day.png)
+
+### Rippedcasts
+
+![Screenshot](/screenshots/rippedcasts.png)
+
+### Roast Turkey
+
+![Screenshot](/screenshots/roast-turkey.png)
+
+### Rose Pine Moon
+
+![Screenshot](/screenshots/rose-pine-moon.png)
+
+### Rose Pine
+
+![Screenshot](/screenshots/rose-pine.png)
+
+### Rosewood Ink
+
+![Screenshot](/screenshots/rosewood-ink.png)
+
+### Rothko — Black and Gray
+
+![Screenshot](/screenshots/rothko----black-and-gray.png)
+
+### Rothko — Blue and Gray
+
+![Screenshot](/screenshots/rothko----blue-and-gray.png)
+
+### Rothko — Blue Divided by Blue
+
+![Screenshot](/screenshots/rothko----blue-divided-by-blue.png)
+
+### Rothko — Four Darks in Red
+
+![Screenshot](/screenshots/rothko----four-darks-in-red.png)
+
+### Rothko — No. 4
+
+![Screenshot](/screenshots/rothko----no-4.png)
+
+### Rothko — Untitled 1957
+
+![Screenshot](/screenshots/rothko----untitled-1957.png)
+
+### Rothko — Untitled 1969
+
+![Screenshot](/screenshots/rothko----untitled-1969.png)
+
+### Rouge 2
+
+![Screenshot](/screenshots/rouge-2.png)
+
+### Royal
+
+![Screenshot](/screenshots/royal.png)
+
+### Rudolph the Red-Nosed Renderer
+
+![Screenshot](/screenshots/rudolph-the-red-nosed-renderer.png)
+
+### Ryuuko
+
+![Screenshot](/screenshots/ryuuko.png)
+
+### Saffron Nightfall
+
+![Screenshot](/screenshots/saffron-nightfall.png)
+
+### Sage Stuffing
+
+![Screenshot](/screenshots/sage-stuffing.png)
+
+### Saguaro
+
+![Screenshot](/screenshots/saguaro.png)
+
+### Sakura
+
+![Screenshot](/screenshots/sakura.png)
+
+### Salem
+
+![Screenshot](/screenshots/salem.png)
+
+### Santa Syntax
+
+![Screenshot](/screenshots/santa-syntax.png)
+
+### Sapphire Marquee
+
+![Screenshot](/screenshots/sapphire-marquee.png)
+
+### Sardinia Orbace (Dark)
+
+![Screenshot](/screenshots/sardinia-orbace-dark.png)
+
+### Scabos Sand
+
+![Screenshot](/screenshots/scabos-sand.png)
+
+### Scarlet Protocol
+
+![Screenshot](/screenshots/scarlet-protocol.png)
+
+### Sea Shells
+
+![Screenshot](/screenshots/sea-shells.png)
+
+### Seafoam Pastel
+
+![Screenshot](/screenshots/seafoam-pastel.png)
+
+### Seance
+
+![Screenshot](/screenshots/seance.png)
+
+### Secret Squirrel
+
+![Screenshot](/screenshots/secret-squirrel.png)
+
+### Sedona
+
+![Screenshot](/screenshots/sedona.png)
+
+### SeedFlip Abyss
+
+![Screenshot](/screenshots/seedflip-abyss.png)
+
+### SeedFlip Canopy
+
+![Screenshot](/screenshots/seedflip-canopy.png)
+
+### SeedFlip Ember
+
+![Screenshot](/screenshots/seedflip-ember.png)
+
+### SeedFlip Inkwell
+
+![Screenshot](/screenshots/seedflip-inkwell.png)
+
+### SeedFlip Nightfall
+
+![Screenshot](/screenshots/seedflip-nightfall.png)
+
+### SeedFlip Phosphor
+
+![Screenshot](/screenshots/seedflip-phosphor.png)
+
+### SeedFlip Pulse
+
+![Screenshot](/screenshots/seedflip-pulse.png)
+
+### SeedFlip Ultraviolet
+
+![Screenshot](/screenshots/seedflip-ultraviolet.png)
+
+### SeedFlip Voltage
+
+![Screenshot](/screenshots/seedflip-voltage.png)
+
+### SeedFlip Wavelength
+
+![Screenshot](/screenshots/seedflip-wavelength.png)
+
+### Selenized Black
+
+![Screenshot](/screenshots/selenized-black.png)
+
+### Selenized Dark
+
+![Screenshot](/screenshots/selenized-dark.png)
+
+### Seoulbones Dark
+
+![Screenshot](/screenshots/seoulbones-dark.png)
+
+### Sequoia Monochrome Dark
+
+![Screenshot](/screenshots/sequoia-monochrome-dark.png)
+
+### Sequoia Moonlight Dark
+
+![Screenshot](/screenshots/sequoia-moonlight-dark.png)
+
+### Sequoia Retro Dark
+
+![Screenshot](/screenshots/sequoia-retro-dark.png)
+
+### Serendipity Midnight
+
+![Screenshot](/screenshots/serendipity-midnight.png)
+
+### Serendipity Sunset
+
+![Screenshot](/screenshots/serendipity-sunset.png)
+
+### Seti
+
+![Screenshot](/screenshots/seti.png)
+
+### Shades Of Purple
+
+![Screenshot](/screenshots/shades-of-purple.png)
+
+### Shaker Prussian (Dark)
+
+![Screenshot](/screenshots/shaker-prussian-dark.png)
+
+### Shaman
+
+![Screenshot](/screenshots/shaman.png)
+
+### Shuimo Night
+
+![Screenshot](/screenshots/shuimo-night.png)
+
+### Sierra Gold
+
+![Screenshot](/screenshots/sierra-gold.png)
+
+### Signal Ghost
+
+![Screenshot](/screenshots/signal-ghost.png)
+
+### Silent Empire
+
+![Screenshot](/screenshots/silent-empire.png)
+
+### Silent Night Shift
+
+![Screenshot](/screenshots/silent-night-shift.png)
+
+### SilkCircuit Glow
+
+![Screenshot](/screenshots/silkcircuit-glow.png)
+
+### SilkCircuit Neon
+
+![Screenshot](/screenshots/silkcircuit-neon.png)
+
+### SilkCircuit Soft
+
+![Screenshot](/screenshots/silkcircuit-soft.png)
+
+### SilkCircuit Vibrant
+
+![Screenshot](/screenshots/silkcircuit-vibrant.png)
+
+### Slate
+
+![Screenshot](/screenshots/slate.png)
+
+### Sleepy Hollow
+
+![Screenshot](/screenshots/sleepy-hollow.png)
+
+### Sleigh Ride
+
+![Screenshot](/screenshots/sleigh-ride.png)
+
+### SLOMP
+
+![Screenshot](/screenshots/slomp.png)
+
+### Smoke on the Terminal
+
+![Screenshot](/screenshots/smoke-on-the-terminal.png)
+
+### Smyck
+
+![Screenshot](/screenshots/smyck.png)
+
+### Snazzy Soft
+
+![Screenshot](/screenshots/snazzy-soft.png)
+
+### Snazzy
+
+![Screenshot](/screenshots/snazzy.png)
+
+### Snipe
+
+![Screenshot](/screenshots/snipe.png)
+
+### Soft Server
+
+![Screenshot](/screenshots/soft-server.png)
+
+### Solarized Darcula
+
+![Screenshot](/screenshots/solarized-darcula.png)
+
+### Solarized Dark Higher Contrast
+
+![Screenshot](/screenshots/solarized-dark-higher-contrast.png)
+
+### Solarized Dark Patched
+
+![Screenshot](/screenshots/solarized-dark-patched.png)
+
+### Solarized Osaka Night
+
+![Screenshot](/screenshots/solarized-osaka-night.png)
+
+### Sonokai
+
+![Screenshot](/screenshots/sonokai.png)
+
+### Sonoran Afterglow
+
+![Screenshot](/screenshots/sonoran-afterglow.png)
+
+### Sonoran Blue Hour
+
+![Screenshot](/screenshots/sonoran-blue-hour.png)
+
+### Sonoran Dusk
+
+![Screenshot](/screenshots/sonoran-dusk.png)
+
+### Sour Grapes
+
+![Screenshot](/screenshots/sour-grapes.png)
+
+### Spacedust
+
+![Screenshot](/screenshots/spacedust.png)
+
+### Spacegray Bright
+
+![Screenshot](/screenshots/spacegray-bright.png)
+
+### Spacegray Eighties Dull
+
+![Screenshot](/screenshots/spacegray-eighties-dull.png)
+
+### Spacegray Eighties
+
+![Screenshot](/screenshots/spacegray-eighties.png)
+
+### Spacegray
+
+![Screenshot](/screenshots/spacegray.png)
+
+### Spiderman
+
+![Screenshot](/screenshots/spiderman.png)
+
+### Splits Clubhouse
+
+![Screenshot](/screenshots/splits-clubhouse.png)
+
+### Square
+
+![Screenshot](/screenshots/square.png)
+
+### Squirrelsong Dark
+
+![Screenshot](/screenshots/squirrelsong-dark.png)
+
+### Srcery
+
+![Screenshot](/screenshots/srcery.png)
+
+### Stag Dark
+
+![Screenshot](/screenshots/stag-dark.png)
+
+### Stairway Skies
+
+![Screenshot](/screenshots/stairway-skies.png)
+
+### Starlight
+
+![Screenshot](/screenshots/starlight.png)
+
+### Static Noir
+
+![Screenshot](/screenshots/static-noir.png)
+
+### Stillwater
+
+![Screenshot](/screenshots/stillwater.png)
+
+### Stone
+
+![Screenshot](/screenshots/stone.png)
+
+### Stranger Theme Dimension X
+
+![Screenshot](/screenshots/stranger-theme-dimension-x.png)
+
+### Stranger Theme Hawkins
+
+![Screenshot](/screenshots/stranger-theme-hawkins.png)
+
+### Stranger Theme Starcourt
+
+![Screenshot](/screenshots/stranger-theme-starcourt.png)
+
+### Stranger Theme The Lab
+
+![Screenshot](/screenshots/stranger-theme-the-lab.png)
+
+### Stranger Theme Tigers
+
+![Screenshot](/screenshots/stranger-theme-tigers.png)
+
+### Stranger Theme Upside Down
+
+![Screenshot](/screenshots/stranger-theme-upside-down.png)
+
+### Sublette
+
+![Screenshot](/screenshots/sublette.png)
+
+### Subliminal
+
+![Screenshot](/screenshots/subliminal.png)
+
+### Sugarplum Syntax
+
+![Screenshot](/screenshots/sugarplum-syntax.png)
+
+### Sugarplum
+
+![Screenshot](/screenshots/sugarplum.png)
+
+### Sumi Ink
+
+![Screenshot](/screenshots/sumi-ink.png)
+
+### Sumi Phosphor
+
+![Screenshot](/screenshots/sumi-phosphor.png)
+
+### Sundried
+
+![Screenshot](/screenshots/sundried.png)
+
+### Sunset Copper Relay
+
+![Screenshot](/screenshots/sunset-copper-relay.png)
+
+### Sunset Drive
+
+![Screenshot](/screenshots/sunset-drive.png)
+
+### Sunset Strip
+
+![Screenshot](/screenshots/sunset-strip.png)
+
+### Sweet Emotion
+
+![Screenshot](/screenshots/sweet-emotion.png)
+
+### Sweet Potato Casserole
+
+![Screenshot](/screenshots/sweet-potato-casserole.png)
+
+### Symfonic
+
+![Screenshot](/screenshots/symfonic.png)
+
+### Syncopation
+
+![Screenshot](/screenshots/syncopation.png)
+
+### Synthwave Alpha
+
+![Screenshot](/screenshots/synthwave-alpha.png)
+
+### Synthwave Everything
+
+![Screenshot](/screenshots/synthwave-everything.png)
+
+### Synthwave
+
+![Screenshot](/screenshots/synthwave.png)
+
+### Tailwind Dark
+
+![Screenshot](/screenshots/tailwind-dark.png)
+
+### Tamil Kolam (Dark)
+
+![Screenshot](/screenshots/tamil-kolam-dark.png)
+
+### Tanaka — Electric Dress
+
+![Screenshot](/screenshots/tanaka----electric-dress.png)
+
+### Tanaka — Gate of Hell
+
+![Screenshot](/screenshots/tanaka----gate-of-hell.png)
+
+### Tanaka — Thanks Sam
+
+![Screenshot](/screenshots/tanaka----thanks-sam.png)
+
+### Tanaka — The Void
+
+![Screenshot](/screenshots/tanaka----the-void.png)
+
+### Tank
+
+![Screenshot](/screenshots/tank.png)
+
+### Tearout
+
+![Screenshot](/screenshots/tearout.png)
+
+### Teerb
+
+![Screenshot](/screenshots/teerb.png)
+
+### Terafox
+
+![Screenshot](/screenshots/terafox.png)
+
+### Terminal Basic Dark
+
+![Screenshot](/screenshots/terminal-basic-dark.png)
+
+### Terminal Green 1999
+
+![Screenshot](/screenshots/terminal-green-1999.png)
+
+### TerminalStyles Christmas
+
+![Screenshot](/screenshots/terminalstyles-christmas.png)
+
+### TerminalStyles Golden Forest
+
+![Screenshot](/screenshots/terminalstyles-golden-forest.png)
+
+### TerminalStyles Octopus
+
+![Screenshot](/screenshots/terminalstyles-octopus.png)
+
+### TerminalStyles Phosphor
+
+![Screenshot](/screenshots/terminalstyles-phosphor.png)
+
+### TerminalStyles Skyline
+
+![Screenshot](/screenshots/terminalstyles-skyline.png)
+
+### TerminalStyles Sober
+
+![Screenshot](/screenshots/terminalstyles-sober.png)
+
+### Termius Dark
+
+![Screenshot](/screenshots/termius-dark.png)
+
+### Thankful Twilight
+
+![Screenshot](/screenshots/thankful-twilight.png)
+
+### Thayer Bright
+
+![Screenshot](/screenshots/thayer-bright.png)
+
+### The Adventures of Gulliver
+
+![Screenshot](/screenshots/the-adventures-of-gulliver.png)
+
+### The Fog
+
+![Screenshot](/screenshots/the-fog.png)
+
+### The Hillbilly Bears
+
+![Screenshot](/screenshots/the-hillbilly-bears.png)
+
+### The Hulk
+
+![Screenshot](/screenshots/the-hulk.png)
+
+### The Matrix
+
+![Screenshot](/screenshots/the-matrix.png)
+
+### The Three Musketeers
+
+![Screenshot](/screenshots/the-three-musketeers.png)
+
+### The Waterfront
+
+![Screenshot](/screenshots/the-waterfront.png)
+
+### Thirteen
+
+![Screenshot](/screenshots/thirteen.png)
+
+### This One Goes to 11
+
+![Screenshot](/screenshots/this-one-goes-to-11.png)
+
+### Thyme After Rain
+
+![Screenshot](/screenshots/thyme-after-rain.png)
+
+### Tideglass
+
+![Screenshot](/screenshots/tideglass.png)
+
+### Tinacious Design Dark
+
+![Screenshot](/screenshots/tinacious-design-dark.png)
+
+### Tinsel Town
+
+![Screenshot](/screenshots/tinsel-town.png)
+
+### Token Dark
+
+![Screenshot](/screenshots/token-dark.png)
+
+### TokyoNight Moon
+
+![Screenshot](/screenshots/tokyonight-moon.png)
+
+### TokyoNight Night
+
+![Screenshot](/screenshots/tokyonight-night.png)
+
+### TokyoNight Storm
+
+![Screenshot](/screenshots/tokyonight-storm.png)
+
+### TokyoNight
+
+![Screenshot](/screenshots/tokyonight.png)
+
+### Tomorrow Night Blue
+
+![Screenshot](/screenshots/tomorrow-night-blue.png)
+
+### Tomorrow Night Bright
+
+![Screenshot](/screenshots/tomorrow-night-bright.png)
+
+### Tomorrow Night Burns
+
+![Screenshot](/screenshots/tomorrow-night-burns.png)
+
+### Tomorrow Night Eighties
+
+![Screenshot](/screenshots/tomorrow-night-eighties.png)
+
+### Tomorrow Night
+
+![Screenshot](/screenshots/tomorrow-night.png)
+
+### Towering Pines
+
+![Screenshot](/screenshots/towering-pines.png)
+
+### Toy Chest
+
+![Screenshot](/screenshots/toy-chest.png)
+
+### traffic
+
+![Screenshot](/screenshots/traffic.png)
+
+### Trapped in Amber
+
+![Screenshot](/screenshots/trapped-in-amber.png)
+
+### Treehouse
+
+![Screenshot](/screenshots/treehouse.png)
+
+### Trick or Treat
+
+![Screenshot](/screenshots/trick-or-treat.png)
+
+### Trinity
+
+![Screenshot](/screenshots/trinity.png)
+
+### Tumbling Stones
+
+![Screenshot](/screenshots/tumbling-stones.png)
+
+### Turkey Trot
+
+![Screenshot](/screenshots/turkey-trot.png)
+
+### Turquoise Trail
+
+![Screenshot](/screenshots/turquoise-trail.png)
+
+### Twilight
+
+![Screenshot](/screenshots/twilight.png)
+
+### Ubuntu
+
+![Screenshot](/screenshots/ubuntu.png)
+
+### Ujima Workshop
+
+![Screenshot](/screenshots/ujima-workshop.png)
+
+### Ultra Dark
+
+![Screenshot](/screenshots/ultra-dark.png)
+
+### Ultra Violent
+
+![Screenshot](/screenshots/ultra-violent.png)
+
+### Ultraviolet Hour
+
+![Screenshot](/screenshots/ultraviolet-hour.png)
+
+### Umoja Afterglow
+
+![Screenshot](/screenshots/umoja-afterglow.png)
+
+### Unalive 'Em All
+
+![Screenshot](/screenshots/unalive-em-all.png)
+
+### Undead
+
+![Screenshot](/screenshots/undead.png)
+
+### Under The Sea
+
+![Screenshot](/screenshots/under-the-sea.png)
+
+### urban
+
+![Screenshot](/screenshots/urban.png)
+
+### Urple
+
+![Screenshot](/screenshots/urple.png)
+
+### Vacuum Tube
+
+![Screenshot](/screenshots/vacuum-tube.png)
+
+### Vague
+
+![Screenshot](/screenshots/vague.png)
+
+### Vaporwave Sunset
+
+![Screenshot](/screenshots/vaporwave-sunset.png)
+
+### Vaughn
+
+![Screenshot](/screenshots/vaughn.png)
+
+### Velvet Court
+
+![Screenshot](/screenshots/velvet-court.png)
+
+### Velvet Noel
+
+![Screenshot](/screenshots/velvet-noel.png)
+
+### Velvet Slate
+
+![Screenshot](/screenshots/velvet-slate.png)
+
+### Velvet Undertow
+
+![Screenshot](/screenshots/velvet-undertow.png)
+
+### Vercel
+
+![Screenshot](/screenshots/vercel.png)
+
+### Verdigris
+
+![Screenshot](/screenshots/verdigris.png)
+
+### Vesper
+
+![Screenshot](/screenshots/vesper.png)
+
+### Vibrant Ink
+
+![Screenshot](/screenshots/vibrant-ink.png)
+
+### Violet Dark
+
+![Screenshot](/screenshots/violet-dark.png)
+
+### Violite
+
+![Screenshot](/screenshots/violite.png)
+
+### Warm Burnout Dark
+
+![Screenshot](/screenshots/warm-burnout-dark.png)
+
+### Warm Neon
+
+![Screenshot](/screenshots/warm-neon.png)
+
+### Wasteland Terminal
+
+![Screenshot](/screenshots/wasteland-terminal.png)
+
+### Wez
+
+![Screenshot](/screenshots/wez.png)
+
+### Whimsy
+
+![Screenshot](/screenshots/whimsy.png)
+
+### Wild Charm Dark
+
+![Screenshot](/screenshots/wild-charm-dark.png)
+
+### Wild Cherry
+
+![Screenshot](/screenshots/wild-cherry.png)
+
+### Wilmersdorf
+
+![Screenshot](/screenshots/wilmersdorf.png)
+
+### Witches' Brew
+
+![Screenshot](/screenshots/witches-brew.png)
+
+### Witching Hour
+
+![Screenshot](/screenshots/witching-hour.png)
+
+### Wixárika Haramara (Dark)
+
+![Screenshot](/screenshots/wixarika-haramara-dark.png)
+
+### Wombat
+
+![Screenshot](/screenshots/wombat.png)
+
+### Wryan
+
+![Screenshot](/screenshots/wryan.png)
+
+### Wuxing Night
+
+![Screenshot](/screenshots/wuxing-night.png)
+
+### X Berlin
+
+![Screenshot](/screenshots/x-berlin.png)
+
+### X Bogota
+
+![Screenshot](/screenshots/x-bogota.png)
+
+### X Lahabana
+
+![Screenshot](/screenshots/x-lahabana.png)
+
+### X Miami
+
+![Screenshot](/screenshots/x-miami.png)
+
+### X Oslo
+
+![Screenshot](/screenshots/x-oslo.png)
+
+### X Paris
+
+![Screenshot](/screenshots/x-paris.png)
+
+### X Praha
+
+![Screenshot](/screenshots/x-praha.png)
+
+### X Tokio
+
+![Screenshot](/screenshots/x-tokio.png)
+
+### X
+
+![Screenshot](/screenshots/x.png)
+
+### Xcode Dark hc
+
+![Screenshot](/screenshots/xcode-dark-hc.png)
+
+### Xcode Dark
+
+![Screenshot](/screenshots/xcode-dark.png)
+
+### Xcode WWDC
+
+![Screenshot](/screenshots/xcode-wwdc.png)
+
+### Yolŋu Galawu (Dark)
+
+![Screenshot](/screenshots/yolngu-galawu-dark.png)
+
+### Yule Log On
+
+![Screenshot](/screenshots/yule-log-on.png)
+
+### Zacess Dark
+
+![Screenshot](/screenshots/zacess-dark.png)
+
+### Zacess Deep Contrast Dark
+
+![Screenshot](/screenshots/zacess-deep-contrast-dark.png)
+
+### Zacess High Contrast Dark
+
+![Screenshot](/screenshots/zacess-high-contrast-dark.png)
+
+### Zacess Warm Dark
+
+![Screenshot](/screenshots/zacess-warm-dark.png)
+
+### Zacess Yellow on Black
+
+![Screenshot](/screenshots/zacess-yellow-on-black.png)
+
+### Zalipie Sadza (Dark)
+
+![Screenshot](/screenshots/zalipie-sadza-dark.png)
+
+### Zenbones Dark
+
+![Screenshot](/screenshots/zenbones-dark.png)
+
+### Zenburn
+
+![Screenshot](/screenshots/zenburn.png)
+
+### Zenburned
+
+![Screenshot](/screenshots/zenburned.png)
+
+### Zenwritten Dark
+
+![Screenshot](/screenshots/zenwritten-dark.png)
+
+### Zoomie
+
+![Screenshot](/screenshots/zoomie.png)
+
+### Złotnica Aksamit (Dark)
+
+![Screenshot](/screenshots/zlotnica-aksamit-dark.png)
+
+### Łowicz Wycinanka (Dark)
+
+![Screenshot](/screenshots/lowicz-wycinanka-dark.png)
+
+### Ōmisoka Quiet
+
+![Screenshot](/screenshots/omisoka-quiet.png)
+
+### 🇺🇸 U.S. Air Force
+
+![Screenshot](/screenshots/-us-air-force.png)
+
+### 🇺🇸 U.S. Army
+
+![Screenshot](/screenshots/-us-army.png)
+
+### 🇺🇸 U.S. Marine Corps
+
+![Screenshot](/screenshots/-us-marine-corps.png)
+
+### 🇺🇸 U.S. Navy
+
+![Screenshot](/screenshots/-us-navy.png)
+
+### 🇺🇸 U.S. Space Force
+
+![Screenshot](/screenshots/-us-space-force.png)
+
+### Light Themes<a name="lightthemes"></a>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+### 3024 Day
+
+![Screenshot](/screenshots/3024-day.png)
+
+### Acoustic Alchemy
+
+![Screenshot](/screenshots/acoustic-alchemy.png)
+
+### Adwaita
+
+![Screenshot](/screenshots/adwaita.png)
+
+### Afterimage
+
+![Screenshot](/screenshots/afterimage.png)
+
+### Ainu Attus (Light)
+
+![Screenshot](/screenshots/ainu-attus-light.png)
+
+### Aizen Light
+
+![Screenshot](/screenshots/aizen-light.png)
+
+### Aizome Kamenozoki (Light)
+
+![Screenshot](/screenshots/aizome-kamenozoki-light.png)
+
+### Alabaster
+
+![Screenshot](/screenshots/alabaster.png)
+
+### Alpine Milk
+
+![Screenshot](/screenshots/alpine-milk.png)
+
+### AlxPro Light
+
+![Screenshot](/screenshots/alxpro-light.png)
+
+### Analyzed Light
+
+![Screenshot](/screenshots/analyzed-light.png)
+
+### Apple Pie
+
+![Screenshot](/screenshots/apple-pie.png)
+
+### Apple System Colors Light
+
+![Screenshot](/screenshots/apple-system-colors-light.png)
+
+### Apricot Margin
+
+![Screenshot](/screenshots/apricot-margin.png)
+
+### Arabian Knights
+
+![Screenshot](/screenshots/arabian-knights.png)
+
+### Atom One Light
+
+![Screenshot](/screenshots/atom-one-light.png)
+
+### Aubade
+
+![Screenshot](/screenshots/aubade.png)
+
+### Ayu Light
+
+![Screenshot](/screenshots/ayu-light.png)
+
+### Barbenheimer Dreamhouse
+
+![Screenshot](/screenshots/barbenheimer-dreamhouse.png)
+
+### Basileous Light
+
+![Screenshot](/screenshots/basileous-light.png)
+
+### Bauhaus Light
+
+![Screenshot](/screenshots/bauhaus-light.png)
+
+### Belafonte Day
+
+![Screenshot](/screenshots/belafonte-day.png)
+
+### Bengal Laal Paar (Light)
+
+![Screenshot](/screenshots/bengal-laal-paar-light.png)
+
+### Bingo
+
+![Screenshot](/screenshots/bingo.png)
+
+### Blood Light
+
+![Screenshot](/screenshots/blood-light.png)
+
+### Blue on Blue Hour
+
+![Screenshot](/screenshots/blue-on-blue-hour.png)
+
+### Blueprint
+
+![Screenshot](/screenshots/blueprint.png)
+
+### Bluloco Light
+
+![Screenshot](/screenshots/bluloco-light.png)
+
+### Bone Yard
+
+![Screenshot](/screenshots/bone-yard.png)
+
+### Boxing Day Breather
+
+![Screenshot](/screenshots/boxing-day-breather.png)
+
+### Breadog
+
+![Screenshot](/screenshots/breadog.png)
+
+### Builtin Light
+
+![Screenshot](/screenshots/builtin-light.png)
+
+### Builtin Tango Light
+
+![Screenshot](/screenshots/builtin-tango-light.png)
+
+### Buttercup
+
+![Screenshot](/screenshots/buttercup.png)
+
+### Butternut Squash
+
+![Screenshot](/screenshots/butternut-squash.png)
+
+### Cactus Bloom
+
+![Screenshot](/screenshots/cactus-bloom.png)
+
+### Callie Light
+
+![Screenshot](/screenshots/callie-light.png)
+
+### Candy Cane
+
+![Screenshot](/screenshots/candy-cane.png)
+
+### Candy Corn
+
+![Screenshot](/screenshots/candy-corn.png)
+
+### Carbon Paper
+
+![Screenshot](/screenshots/carbon-paper.png)
+
+### Cassette Tape
+
+![Screenshot](/screenshots/cassette-tape.png)
+
+### Catppuccin Latte
+
+![Screenshot](/screenshots/catppuccin-latte.png)
+
+### Celadon Halo
+
+![Screenshot](/screenshots/celadon-halo.png)
+
+### Champagne Buffer
+
+![Screenshot](/screenshots/champagne-buffer.png)
+
+### Champagne
+
+![Screenshot](/screenshots/champagne.png)
+
+### Claude Light
+
+![Screenshot](/screenshots/claude-light.png)
+
+### Claude
+
+![Screenshot](/screenshots/claude.png)
+
+### Clay Notebook
+
+![Screenshot](/screenshots/clay-notebook.png)
+
+### Clear Light
+
+![Screenshot](/screenshots/clear-light.png)
+
+### Clear Paper
+
+![Screenshot](/screenshots/clear-paper.png)
+
+### Clearsight Light
+
+![Screenshot](/screenshots/clearsight-light.png)
+
+### CLRS
+
+![Screenshot](/screenshots/clrs.png)
+
+### Code 2026 Light
+
+![Screenshot](/screenshots/code-2026-light.png)
+
+### Coffee Theme
+
+![Screenshot](/screenshots/coffee-theme.png)
+
+### Cold Storage
+
+![Screenshot](/screenshots/cold-storage.png)
+
+### Condo — Couple on Blue Striped Chair
+
+![Screenshot](/screenshots/condo----couple-on-blue-striped-chair.png)
+
+### Coral Cameo
+
+![Screenshot](/screenshots/coral-cameo.png)
+
+### Corn
+
+![Screenshot](/screenshots/corn.png)
+
+### Cornflower Cloud
+
+![Screenshot](/screenshots/cornflower-cloud.png)
+
+### Cursor Light
+
+![Screenshot](/screenshots/cursor-light.png)
+
+### Danqing Paper (Light)
+
+![Screenshot](/screenshots/danqing-paper-light.png)
+
+### datum (light)
+
+![Screenshot](/screenshots/datum-light.png)
+
+### Dawnfox
+
+![Screenshot](/screenshots/dawnfox.png)
+
+### Daybreak
+
+![Screenshot](/screenshots/daybreak.png)
+
+### Daybreaker
+
+![Screenshot](/screenshots/daybreaker.png)
+
+### Dayfox
+
+![Screenshot](/screenshots/dayfox.png)
+
+### Daylight
+
+![Screenshot](/screenshots/daylight.png)
+
+### De Amaral — Bruma D1
+
+![Screenshot](/screenshots/de-amaral----bruma-d1.png)
+
+### Demuth — Buildings Lancaster
+
+![Screenshot](/screenshots/demuth----buildings-lancaster.png)
+
+### Demuth — End of the Parade
+
+![Screenshot](/screenshots/demuth----end-of-the-parade.png)
+
+### Demuth — My Egypt
+
+![Screenshot](/screenshots/demuth----my-egypt.png)
+
+### Demuth — Provincetown Dunes
+
+![Screenshot](/screenshots/demuth----provincetown-dunes.png)
+
+### Demuth — Sail in Two Movements
+
+![Screenshot](/screenshots/demuth----sail-in-two-movements.png)
+
+### Demuth — Welcome to Our City
+
+![Screenshot](/screenshots/demuth----welcome-to-our-city.png)
+
+### Desert Morning
+
+![Screenshot](/screenshots/desert-morning.png)
+
+### Drooper
+
+![Screenshot](/screenshots/drooper.png)
+
+### Earl Grey
+
+![Screenshot](/screenshots/earl-grey.png)
+
+### Edge Light
+
+![Screenshot](/screenshots/edge-light.png)
+
+### Edo Nezumi (Light)
+
+![Screenshot](/screenshots/edo-nezumi-light.png)
+
+### Electron Highlighter Day
+
+![Screenshot](/screenshots/electron-highlighter-day.png)
+
+### Everforest Light Hard
+
+![Screenshot](/screenshots/everforest-light-hard.png)
+
+### Everforest Light Med
+
+![Screenshot](/screenshots/everforest-light-med.png)
+
+### Everforest Light Soft
+
+![Screenshot](/screenshots/everforest-light-soft.png)
+
+### Farmhouse Light
+
+![Screenshot](/screenshots/farmhouse-light.png)
+
+### First Frost
+
+![Screenshot](/screenshots/first-frost.png)
+
+### Fleegle
+
+![Screenshot](/screenshots/fleegle.png)
+
+### Flexoki Light
+
+![Screenshot](/screenshots/flexoki-light.png)
+
+### Flynt Light
+
+![Screenshot](/screenshots/flynt-light.png)
+
+### Fresh Page Pending
+
+![Screenshot](/screenshots/fresh-page-pending.png)
+
+### Frostbyte
+
+![Screenshot](/screenshots/frostbyte.png)
+
+### Frosted Fern
+
+![Screenshot](/screenshots/frosted-fern.png)
+
+### Frostline
+
+![Screenshot](/screenshots/frostline.png)
+
+### Frosty the Snowterminal
+
+![Screenshot](/screenshots/frosty-the-snowterminal.png)
+
+### Gelt Trip
+
+![Screenshot](/screenshots/gelt-trip.png)
+
+### Gilded Porcelain
+
+![Screenshot](/screenshots/gilded-porcelain.png)
+
+### GitHub Light Colorblind
+
+![Screenshot](/screenshots/github-light-colorblind.png)
+
+### GitHub Light Default
+
+![Screenshot](/screenshots/github-light-default.png)
+
+### GitHub Light High Contrast
+
+![Screenshot](/screenshots/github-light-high-contrast.png)
+
+### GitHub
+
+![Screenshot](/screenshots/github.png)
+
+### GitLab Light
+
+![Screenshot](/screenshots/gitlab-light.png)
+
+### Glacier Mint
+
+![Screenshot](/screenshots/glacier-mint.png)
+
+### Glacier Sorbet
+
+![Screenshot](/screenshots/glacier-sorbet.png)
+
+### Golden Hush
+
+![Screenshot](/screenshots/golden-hush.png)
+
+### Golden Mischief
+
+![Screenshot](/screenshots/golden-mischief.png)
+
+### Golden Retriever Cream
+
+![Screenshot](/screenshots/golden-retriever-cream.png)
+
+### Golden Retriever Honey
+
+![Screenshot](/screenshots/golden-retriever-honey.png)
+
+### Golden Retriever Red
+
+![Screenshot](/screenshots/golden-retriever-red.png)
+
+### Golden Stocking
+
+![Screenshot](/screenshots/golden-stocking.png)
+
+### Great Pumpkin
+
+![Screenshot](/screenshots/great-pumpkin.png)
+
+### Grok Day
+
+![Screenshot](/screenshots/grok-day.png)
+
+### Gruvbox Light Hard
+
+![Screenshot](/screenshots/gruvbox-light-hard.png)
+
+### Gruvbox Light
+
+![Screenshot](/screenshots/gruvbox-light.png)
+
+### Gruvbox Material Light
+
+![Screenshot](/screenshots/gruvbox-material-light.png)
+
+### Guava Silk
+
+![Screenshot](/screenshots/guava-silk.png)
+
+### Gujarat Rann (Light)
+
+![Screenshot](/screenshots/gujarat-rann-light.png)
+
+### Havn Daggry
+
+![Screenshot](/screenshots/havn-daggry.png)
+
+### High Desert Snow
+
+![Screenshot](/screenshots/high-desert-snow.png)
+
+### Hmong Hemp (Light)
+
+![Screenshot](/screenshots/hmong-hemp-light.png)
+
+### HN Classic
+
+![Screenshot](/screenshots/hn-classic.png)
+
+### Holi Day
+
+![Screenshot](/screenshots/holi-day.png)
+
+### Horizon Bright
+
+![Screenshot](/screenshots/horizon-bright.png)
+
+### Horizons
+
+![Screenshot](/screenshots/horizons.png)
+
+### Hot Dog Stand (Mustard)
+
+![Screenshot](/screenshots/hot-dog-stand-mustard.png)
+
+### Iceberg Light
+
+![Screenshot](/screenshots/iceberg-light.png)
+
+### Icy Glacier
+
+![Screenshot](/screenshots/icy-glacier.png)
+
+### iglass Light
+
+![Screenshot](/screenshots/iglass-light.png)
+
+### Imani Dawn
+
+![Screenshot](/screenshots/imani-dawn.png)
+
+### Inside the Cabins
+
+![Screenshot](/screenshots/inside-the-cabins.png)
+
+### Isocon Light
+
+![Screenshot](/screenshots/isocon-light.png)
+
+### iTerm2 Light Background
+
+![Screenshot](/screenshots/iterm2-light-background.png)
+
+### iTerm2 Solarized Light
+
+![Screenshot](/screenshots/iterm2-solarized-light.png)
+
+### iTerm2 Tango Light
+
+![Screenshot](/screenshots/iterm2-tango-light.png)
+
+### JetCalm Light
+
+![Screenshot](/screenshots/jetcalm-light.png)
+
+### Jingle Bells
+
+![Screenshot](/screenshots/jingle-bells.png)
+
+### Juniper Glass
+
+![Screenshot](/screenshots/juniper-glass.png)
+
+### Kalaallisuut Qaqortoq (Light)
+
+![Screenshot](/screenshots/kalaallisuut-qaqortoq-light.png)
+
+### Kalamkari Cotton (Light)
+
+![Screenshot](/screenshots/kalamkari-cotton-light.png)
+
+### Kanagawa Lotus
+
+![Screenshot](/screenshots/kanagawa-lotus.png)
+
+### Kanso Pearl
+
+![Screenshot](/screenshots/kanso-pearl.png)
+
+### Karasu Snow
+
+![Screenshot](/screenshots/karasu-snow.png)
+
+### Karawang Pakisjaya
+
+![Screenshot](/screenshots/karawang-pakisjaya.png)
+
+### Karazuri Kami
+
+![Screenshot](/screenshots/karazuri-kami.png)
+
+### Karma Light Dimmed
+
+![Screenshot](/screenshots/karma-light-dimmed.png)
+
+### Karma Light HC
+
+![Screenshot](/screenshots/karma-light-hc.png)
+
+### Karma Light
+
+![Screenshot](/screenshots/karma-light.png)
+
+### Kashubia Niebò (Light)
+
+![Screenshot](/screenshots/kashubia-niebo-light.png)
+
+### Kerala Kasavu (Light)
+
+![Screenshot](/screenshots/kerala-kasavu-light.png)
+
+### Knurl Brass Light
+
+![Screenshot](/screenshots/knurl-brass-light.png)
+
+### Knurl Enamel Light
+
+![Screenshot](/screenshots/knurl-enamel-light.png)
+
+### Knurl Patina Light
+
+![Screenshot](/screenshots/knurl-patina-light.png)
+
+### Knurl Poster Light
+
+![Screenshot](/screenshots/knurl-poster-light.png)
+
+### Kuumba Canvas
+
+![Screenshot](/screenshots/kuumba-canvas.png)
+
+### Lagoon Letterpress
+
+![Screenshot](/screenshots/lagoon-letterpress.png)
+
+### Latke Break
+
+![Screenshot](/screenshots/latke-break.png)
+
+### Leftover Sandwich
+
+![Screenshot](/screenshots/leftover-sandwich.png)
+
+### Lemon Linen
+
+![Screenshot](/screenshots/lemon-linen.png)
+
+### Letterpress
+
+![Screenshot](/screenshots/letterpress.png)
+
+### Light 2026
+
+![Screenshot](/screenshots/light-2026.png)
+
+### Light Owl
+
+![Screenshot](/screenshots/light-owl.png)
+
+### Lilac Chandelier
+
+![Screenshot](/screenshots/lilac-chandelier.png)
+
+### Lilac Paper
+
+![Screenshot](/screenshots/lilac-paper.png)
+
+### Lit Cell Light
+
+![Screenshot](/screenshots/lit-cell-light.png)
+
+### London Columbia Road
+
+![Screenshot](/screenshots/london-columbia-road.png)
+
+### Lumina Aurora Light
+
+![Screenshot](/screenshots/lumina-aurora-light.png)
+
+### Lumina Canopy Light
+
+![Screenshot](/screenshots/lumina-canopy-light.png)
+
+### Lumina Cherenkov Light
+
+![Screenshot](/screenshots/lumina-cherenkov-light.png)
+
+### Lumina Dusk Light
+
+![Screenshot](/screenshots/lumina-dusk-light.png)
+
+### Lumina Ember Light
+
+![Screenshot](/screenshots/lumina-ember-light.png)
+
+### Lumina Espresso Light
+
+![Screenshot](/screenshots/lumina-espresso-light.png)
+
+### Lumina Harbor Light
+
+![Screenshot](/screenshots/lumina-harbor-light.png)
+
+### Lumina Lagoon Light
+
+![Screenshot](/screenshots/lumina-lagoon-light.png)
+
+### Lumina Nebula Light
+
+![Screenshot](/screenshots/lumina-nebula-light.png)
+
+### Lumina Olive Light
+
+![Screenshot](/screenshots/lumina-olive-light.png)
+
+### Lumina Oxblood Light
+
+![Screenshot](/screenshots/lumina-oxblood-light.png)
+
+### Lumina Parchment Light
+
+![Screenshot](/screenshots/lumina-parchment-light.png)
+
+### Lumina Polaire Light
+
+![Screenshot](/screenshots/lumina-polaire-light.png)
+
+### Lumina Quartz Light
+
+![Screenshot](/screenshots/lumina-quartz-light.png)
+
+### Lumina Rayleigh Light
+
+![Screenshot](/screenshots/lumina-rayleigh-light.png)
+
+### Lumina Vitrail Light
+
+![Screenshot](/screenshots/lumina-vitrail-light.png)
+
+### Lunar Dust
+
+![Screenshot](/screenshots/lunar-dust.png)
+
+### Man Page
+
+![Screenshot](/screenshots/man-page.png)
+
+### Maramureș Cânepă (Light)
+
+![Screenshot](/screenshots/maramures-canepa-light.png)
+
+### Mashed Potatoes
+
+![Screenshot](/screenshots/mashed-potatoes.png)
+
+### Matcha Zen
+
+![Screenshot](/screenshots/matcha-zen.png)
+
+### Material
+
+![Screenshot](/screenshots/material.png)
+
+### Mauve Mirage
+
+![Screenshot](/screenshots/mauve-mirage.png)
+
+### Maya Huipil (Light)
+
+![Screenshot](/screenshots/maya-huipil-light.png)
+
+### Mazao Morning
+
+![Screenshot](/screenshots/mazao-morning.png)
+
+### Melange Light
+
+![Screenshot](/screenshots/melange-light.png)
+
+### Merino Light
+
+![Screenshot](/screenshots/merino-light.png)
+
+### Mistletoe Mode
+
+![Screenshot](/screenshots/mistletoe-mode.png)
+
+### Modus Operandi Deuteranopia
+
+![Screenshot](/screenshots/modus-operandi-deuteranopia.png)
+
+### Modus Operandi Tinted
+
+![Screenshot](/screenshots/modus-operandi-tinted.png)
+
+### Modus Operandi Tritanopia
+
+![Screenshot](/screenshots/modus-operandi-tritanopia.png)
+
+### Modus Operandi
+
+![Screenshot](/screenshots/modus-operandi.png)
+
+### Monet — Lumière Dorée
+
+![Screenshot](/screenshots/monet----lumiere-doree.png)
+
+### Monet — Plein Soleil
+
+![Screenshot](/screenshots/monet----plein-soleil.png)
+
+### Monokai Pro Light Sun
+
+![Screenshot](/screenshots/monokai-pro-light-sun.png)
+
+### Monokai Pro Light
+
+![Screenshot](/screenshots/monokai-pro-light.png)
+
+### Monospace Light
+
+![Screenshot](/screenshots/monospace-light.png)
+
+### Moonwalk
+
+![Screenshot](/screenshots/moonwalk.png)
+
+### Moss Rose Light
+
+![Screenshot](/screenshots/moss-rose-light.png)
+
+### Mudhif Qasab (Light)
+
+![Screenshot](/screenshots/mudhif-qasab-light.png)
+
+### Mughal Wasli (Light)
+
+![Screenshot](/screenshots/mughal-wasli-light.png)
+
+### Ndebele Mhlophe (Light)
+
+![Screenshot](/screenshots/ndebele-mhlophe-light.png)
+
+### Neobones Light
+
+![Screenshot](/screenshots/neobones-light.png)
+
+### Nephrite Mint
+
+![Screenshot](/screenshots/nephrite-mint.png)
+
+### Newsprint Fog
+
+![Screenshot](/screenshots/newsprint-fog.png)
+
+### Night Owlish Light
+
+![Screenshot](/screenshots/night-owlish-light.png)
+
+### No Clown Fiesta Light
+
+![Screenshot](/screenshots/no-clown-fiesta-light.png)
+
+### Noctis Hibernus
+
+![Screenshot](/screenshots/noctis-hibernus.png)
+
+### Noctis Lilac
+
+![Screenshot](/screenshots/noctis-lilac.png)
+
+### Noctis Lux
+
+![Screenshot](/screenshots/noctis-lux.png)
+
+### Nord Light
+
+![Screenshot](/screenshots/nord-light.png)
+
+### North Pole Post Office
+
+![Screenshot](/screenshots/north-pole-post-office.png)
+
+### North Woods
+
+![Screenshot](/screenshots/north-woods.png)
+
+### NOTT Dagr
+
+![Screenshot](/screenshots/nott-dagr.png)
+
+### Novel
+
+![Screenshot](/screenshots/novel.png)
+
+### Nudisia
+
+![Screenshot](/screenshots/nudisia.png)
+
+### Numix Light
+
+![Screenshot](/screenshots/numix-light.png)
+
+### Nvim Light
+
+![Screenshot](/screenshots/nvim-light.png)
+
+### Oatmilk
+
+![Screenshot](/screenshots/oatmilk.png)
+
+### One Dark Classic - Cool Light
+
+![Screenshot](/screenshots/one-dark-classic---cool-light.png)
+
+### One Dark Classic - Darker Light
+
+![Screenshot](/screenshots/one-dark-classic---darker-light.png)
+
+### One Dark Classic - Deep Light
+
+![Screenshot](/screenshots/one-dark-classic---deep-light.png)
+
+### One Dark Classic - Light
+
+![Screenshot](/screenshots/one-dark-classic---light.png)
+
+### One Dark Classic - Warm Light
+
+![Screenshot](/screenshots/one-dark-classic---warm-light.png)
+
+### One Dark Classic - Warmer Light
+
+![Screenshot](/screenshots/one-dark-classic---warmer-light.png)
+
+### One Double Light
+
+![Screenshot](/screenshots/one-double-light.png)
+
+### One Half Light
+
+![Screenshot](/screenshots/one-half-light.png)
+
+### One More Candle
+
+![Screenshot](/screenshots/one-more-candle.png)
+
+### Onenord Light
+
+![Screenshot](/screenshots/onenord-light.png)
+
+### Opaline Hour
+
+![Screenshot](/screenshots/opaline-hour.png)
+
+### Open Sky
+
+![Screenshot](/screenshots/open-sky.png)
+
+### OpenCode Light
+
+![Screenshot](/screenshots/opencode-light.png)
+
+### Paper Crane
+
+![Screenshot](/screenshots/paper-crane.png)
+
+### Paper Tiger
+
+![Screenshot](/screenshots/paper-tiger.png)
+
+### Parchment
+
+![Screenshot](/screenshots/parchment.png)
+
+### Patina Lichen
+
+![Screenshot](/screenshots/patina-lichen.png)
+
+### Patina Light
+
+![Screenshot](/screenshots/patina-light.png)
+
+### Patina Stellar
+
+![Screenshot](/screenshots/patina-stellar.png)
+
+### Peach Parasol
+
+![Screenshot](/screenshots/peach-parasol.png)
+
+### Pearl Arcade
+
+![Screenshot](/screenshots/pearl-arcade.png)
+
+### Pelton — The Fountains
+
+![Screenshot](/screenshots/pelton----the-fountains.png)
+
+### Pelton — Winter
+
+![Screenshot](/screenshots/pelton----winter.png)
+
+### Pencil Light
+
+![Screenshot](/screenshots/pencil-light.png)
+
+### Penumbra Light (Semantic 6)
+
+![Screenshot](/screenshots/penumbra-light-semantic-6.png)
+
+### Penumbra Light
+
+![Screenshot](/screenshots/penumbra-light.png)
+
+### Peppermint Plot
+
+![Screenshot](/screenshots/peppermint-plot.png)
+
+### Periwinkle Postscript
+
+![Screenshot](/screenshots/periwinkle-postscript.png)
+
+### Piatto Light
+
+![Screenshot](/screenshots/piatto-light.png)
+
+### Pierre Light
+
+![Screenshot](/screenshots/pierre-light.png)
+
+### Pigment Paper
+
+![Screenshot](/screenshots/pigment-paper.png)
+
+### Pilgrim Linen
+
+![Screenshot](/screenshots/pilgrim-linen.png)
+
+### Pistachio Prive
+
+![Screenshot](/screenshots/pistachio-prive.png)
+
+### Podhale Sukno (Light)
+
+![Screenshot](/screenshots/podhale-sukno-light.png)
+
+### Poimandres White
+
+![Screenshot](/screenshots/poimandres-white.png)
+
+### Pomelo Terrace
+
+![Screenshot](/screenshots/pomelo-terrace.png)
+
+### Porcelain Field
+
+![Screenshot](/screenshots/porcelain-field.png)
+
+### Porcelain
+
+![Screenshot](/screenshots/porcelain.png)
+
+### Precious Pupp
+
+![Screenshot](/screenshots/precious-pupp.png)
+
+### Primary
+
+![Screenshot](/screenshots/primary.png)
+
+### Pro Light
+
+![Screenshot](/screenshots/pro-light.png)
+
+### Punjab Basant (Light)
+
+![Screenshot](/screenshots/punjab-basant-light.png)
+
+### Pyrokai Light
+
+![Screenshot](/screenshots/pyrokai-light.png)
+
+### Quiet Momentum Lavender
+
+![Screenshot](/screenshots/quiet-momentum-lavender.png)
+
+### Quiet Sage
+
+![Screenshot](/screenshots/quiet-sage.png)
+
+### Rainbows and Unicorns Paper White
+
+![Screenshot](/screenshots/rainbows-and-unicorns-paper-white.png)
+
+### Rajasthan Pink City (Light)
+
+![Screenshot](/screenshots/rajasthan-pink-city-light.png)
+
+### Raycast Light
+
+![Screenshot](/screenshots/raycast-light.png)
+
+### Redacted
+
+![Screenshot](/screenshots/redacted.png)
+
+### Returning Light
+
+![Screenshot](/screenshots/returning-light.png)
+
+### Rhoads Concord
+
+![Screenshot](/screenshots/rhoads-concord.png)
+
+### Rhoads LP
+
+![Screenshot](/screenshots/rhoads-lp.png)
+
+### Riley — Late Morning
+
+![Screenshot](/screenshots/riley----late-morning.png)
+
+### Riley — Red with Red 1
+
+![Screenshot](/screenshots/riley----red-with-red-1.png)
+
+### Rose Pine Dawn
+
+![Screenshot](/screenshots/rose-pine-dawn.png)
+
+### Rose Quartz Fizz
+
+![Screenshot](/screenshots/rose-quartz-fizz.png)
+
+### Rosewater
+
+![Screenshot](/screenshots/rosewater.png)
+
+### Royal Rhapsody
+
+![Screenshot](/screenshots/royal-rhapsody.png)
+
+### Safety Glass
+
+![Screenshot](/screenshots/safety-glass.png)
+
+### Saffron Sunday
+
+![Screenshot](/screenshots/saffron-sunday.png)
+
+### Saint Lucia Morning
+
+![Screenshot](/screenshots/saint-lucia-morning.png)
+
+### Sandstone Classic
+
+![Screenshot](/screenshots/sandstone-classic.png)
+
+### Sandstone Ink
+
+![Screenshot](/screenshots/sandstone-ink.png)
+
+### Sandstone Warm
+
+![Screenshot](/screenshots/sandstone-warm.png)
+
+### Sandstone
+
+![Screenshot](/screenshots/sandstone.png)
+
+### Sardinia Camisa (Light)
+
+![Screenshot](/screenshots/sardinia-camisa-light.png)
+
+### Sauber
+
+![Screenshot](/screenshots/sauber.png)
+
+### Sea Glass
+
+![Screenshot](/screenshots/sea-glass.png)
+
+### SeedFlip Amethyst
+
+![Screenshot](/screenshots/seedflip-amethyst.png)
+
+### SeedFlip Carbon
+
+![Screenshot](/screenshots/seedflip-carbon.png)
+
+### SeedFlip Coral
+
+![Screenshot](/screenshots/seedflip-coral.png)
+
+### SeedFlip Glacier
+
+![Screenshot](/screenshots/seedflip-glacier.png)
+
+### SeedFlip Ivory
+
+![Screenshot](/screenshots/seedflip-ivory.png)
+
+### Selenized Light
+
+![Screenshot](/screenshots/selenized-light.png)
+
+### Seoulbones Light
+
+![Screenshot](/screenshots/seoulbones-light.png)
+
+### Sequoia Monochrome Light
+
+![Screenshot](/screenshots/sequoia-monochrome-light.png)
+
+### Sequoia Moonlight Light
+
+![Screenshot](/screenshots/sequoia-moonlight-light.png)
+
+### Sequoia Retro Light
+
+![Screenshot](/screenshots/sequoia-retro-light.png)
+
+### Serendipity Morning
+
+![Screenshot](/screenshots/serendipity-morning.png)
+
+### Shaker Plaster (Light)
+
+![Screenshot](/screenshots/shaker-plaster-light.png)
+
+### Shirley's Shop
+
+![Screenshot](/screenshots/shirleys-shop.png)
+
+### Shokunin
+
+![Screenshot](/screenshots/shokunin.png)
+
+### Shuimo Day
+
+![Screenshot](/screenshots/shuimo-day.png)
+
+### SilkCircuit Dawn
+
+![Screenshot](/screenshots/silkcircuit-dawn.png)
+
+### Silver Shamash
+
+![Screenshot](/screenshots/silver-shamash.png)
+
+### Skylark
+
+![Screenshot](/screenshots/skylark.png)
+
+### Smartphone
+
+![Screenshot](/screenshots/smartphone.png)
+
+### Snorky
+
+![Screenshot](/screenshots/snorky.png)
+
+### Snowglobe Stories
+
+![Screenshot](/screenshots/snowglobe-stories.png)
+
+### Solar Flare
+
+![Screenshot](/screenshots/solar-flare.png)
+
+### Spring
+
+![Screenshot](/screenshots/spring.png)
+
+### Springfield Resident Hight Contrast
+
+![Screenshot](/screenshots/springfield-resident-hight-contrast.png)
+
+### Springfield Resident
+
+![Screenshot](/screenshots/springfield-resident.png)
+
+### Squintless
+
+![Screenshot](/screenshots/squintless.png)
+
+### Stardust Voltage
+
+![Screenshot](/screenshots/stardust-voltage.png)
+
+### Static Memory
+
+![Screenshot](/screenshots/static-memory.png)
+
+### Sumi Linen
+
+![Screenshot](/screenshots/sumi-linen.png)
+
+### Sun Bleached
+
+![Screenshot](/screenshots/sun-bleached.png)
+
+### Switch
+
+![Screenshot](/screenshots/switch.png)
+
+### Tailwind Light
+
+![Screenshot](/screenshots/tailwind-light.png)
+
+### Tamil Olai (Light)
+
+![Screenshot](/screenshots/tamil-olai-light.png)
+
+### Tanaka — Late Clarity
+
+![Screenshot](/screenshots/tanaka----late-clarity.png)
+
+### Tanaka — Neon District
+
+![Screenshot](/screenshots/tanaka----neon-district.png)
+
+### Tanaka — Red and Black
+
+![Screenshot](/screenshots/tanaka----red-and-black.png)
+
+### Tango Adapted
+
+![Screenshot](/screenshots/tango-adapted.png)
+
+### Tango Half Adapted
+
+![Screenshot](/screenshots/tango-half-adapted.png)
+
+### Terminal Basic
+
+![Screenshot](/screenshots/terminal-basic.png)
+
+### Termius Light
+
+![Screenshot](/screenshots/termius-light.png)
+
+### Terracotta Radio
+
+![Screenshot](/screenshots/terracotta-radio.png)
+
+### The Construct
+
+![Screenshot](/screenshots/the-construct.png)
+
+### The Great Road
+
+![Screenshot](/screenshots/the-great-road.png)
+
+### The New Adventures of Huckleberry Finn
+
+![Screenshot](/screenshots/the-new-adventures-of-huckleberry-finn.png)
+
+### The Oracle
+
+![Screenshot](/screenshots/the-oracle.png)
+
+### Thermal Receipt
+
+![Screenshot](/screenshots/thermal-receipt.png)
+
+### Tinacious Design Light
+
+![Screenshot](/screenshots/tinacious-design-light.png)
+
+### Token Light
+
+![Screenshot](/screenshots/token-light.png)
+
+### TokyoNight Day
+
+![Screenshot](/screenshots/tokyonight-day.png)
+
+### Tomorrow
+
+![Screenshot](/screenshots/tomorrow.png)
+
+### Tra La La
+
+![Screenshot](/screenshots/tra-la-la.png)
+
+### Ujamaa Market
+
+![Screenshot](/screenshots/ujamaa-market.png)
+
+### Unikitty
+
+![Screenshot](/screenshots/unikitty.png)
+
+### Vercel Light
+
+![Screenshot](/screenshots/vercel-light.png)
+
+### Vimbones
+
+![Screenshot](/screenshots/vimbones.png)
+
+### Violet Light
+
+![Screenshot](/screenshots/violet-light.png)
+
+### Wake Up Bell
+
+![Screenshot](/screenshots/wake-up-bell.png)
+
+### Warm Burnout Light
+
+![Screenshot](/screenshots/warm-burnout-light.png)
+
+### White Sands
+
+![Screenshot](/screenshots/white-sands.png)
+
+### Wild Charm Light
+
+![Screenshot](/screenshots/wild-charm-light.png)
+
+### Willow Grove
+
+![Screenshot](/screenshots/willow-grove.png)
+
+### Wishbone
+
+![Screenshot](/screenshots/wishbone.png)
+
+### Wisteria Waltz
+
+![Screenshot](/screenshots/wisteria-waltz.png)
+
+### Wixárika Wirikuta (Light)
+
+![Screenshot](/screenshots/wixarika-wirikuta-light.png)
+
+### Wuxing Day
+
+![Screenshot](/screenshots/wuxing-day.png)
+
+### X Helsinki
+
+![Screenshot](/screenshots/x-helsinki.png)
+
+### X London
+
+![Screenshot](/screenshots/x-london.png)
+
+### X Madrid
+
+![Screenshot](/screenshots/x-madrid.png)
+
+### Xcode Light hc
+
+![Screenshot](/screenshots/xcode-light-hc.png)
+
+### Xcode Light
+
+![Screenshot](/screenshots/xcode-light.png)
+
+### Y2K Chrome
+
+![Screenshot](/screenshots/y2k-chrome.png)
+
+### Yngwie's Strat
+
+![Screenshot](/screenshots/yngwies-strat.png)
+
+### Yolŋu Gapaṉ (Light)
+
+![Screenshot](/screenshots/yolngu-gapan-light.png)
+
+### Zacess Cream
+
+![Screenshot](/screenshots/zacess-cream.png)
+
+### Zacess Deep Contrast Light
+
+![Screenshot](/screenshots/zacess-deep-contrast-light.png)
+
+### Zacess High Contrast Light
+
+![Screenshot](/screenshots/zacess-high-contrast-light.png)
+
+### Zacess Light
+
+![Screenshot](/screenshots/zacess-light.png)
+
+### Zacess Warm Light
+
+![Screenshot](/screenshots/zacess-warm-light.png)
+
+### Zalipie Wapno (Light)
+
+![Screenshot](/screenshots/zalipie-wapno-light.png)
+
+### Zenbones
+
+![Screenshot](/screenshots/zenbones.png)
+
+### Zenwritten Light
+
+![Screenshot](/screenshots/zenwritten-light.png)
+
+### Złotnica Płótno (Light)
+
+![Screenshot](/screenshots/zlotnica-plotno-light.png)
+
+### Łowicz Kodra (Light)
+
+![Screenshot](/screenshots/lowicz-kodra-light.png)
+
+### 🇺🇸 U.S. Coast Guard
+
+![Screenshot](/screenshots/-us-coast-guard.png)

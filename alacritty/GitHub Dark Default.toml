@@ -1,0 +1,33 @@
+# Colors (GitHub Dark Default)
+
+[colors.bright]
+black = '#656c76'
+blue = '#79c0ff'
+cyan = '#56d4dd'
+green = '#56d364'
+magenta = '#d2a8ff'
+red = '#ffa198'
+white = '#ffffff'
+yellow = '#e3b341'
+
+[colors.cursor]
+cursor = '#2f81f7'
+text = '#6fc1ff'
+
+[colors.normal]
+black = '#2f3742'
+blue = '#58a6ff'
+cyan = '#39c5cf'
+green = '#3fb950'
+magenta = '#be8fff'
+red = '#ff7b72'
+white = '#f0f6fc'
+yellow = '#d29922'
+
+[colors.primary]
+background = '#0d1117'
+foreground = '#f0f6fc'
+
+[colors.selection]
+background = '#f0f6fc'
+text = '#0d1117'

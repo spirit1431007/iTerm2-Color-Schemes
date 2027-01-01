@@ -1,0 +1,12 @@
+# Atom One Light
+[colors]
+foreground = "#383a42"
+background = "#fafafa"
+cursor_bg = "#526fff"
+cursor_border = "#526fff"
+cursor_fg = "#ffffff"
+selection_bg = "#d0dffc"
+selection_fg = "#2a2c33"
+
+ansi = ["#000000","#de3e35","#3f953a","#d2b67c","#2f5af3","#950095","#0184bc","#bbbbbb"]
+brights = ["#000000","#de3e35","#3f953a","#d2b67c","#2f5af3","#a00095","#0184bc","#ffffff"]

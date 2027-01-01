@@ -1,0 +1,12 @@
+# Lumina Cherenkov Dark
+[colors]
+foreground = "#d7e7f5"
+background = "#021129"
+cursor_bg = "#d7e7f5"
+cursor_border = "#d7e7f5"
+cursor_fg = "#021129"
+selection_bg = "#10325a"
+selection_fg = "#d7e7f5"
+
+ansi = ["#031530","#db6c64","#9ad8a6","#ead293","#4ca1ff","#ecafe6","#8fe7fd","#b7c6d4"]
+brights = ["#738fad","#e79088","#b2f3bf","#ffe6a4","#90bbee","#ffcefa","#bff2ff","#d7e7f5"]

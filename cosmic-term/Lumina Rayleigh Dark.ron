@@ -1,0 +1,41 @@
+(
+    name: "Lumina Rayleigh Dark",
+    foreground: "#d4dfeb",
+    background: "#091d30",
+    cursor: "#d4dfeb",
+    bright_foreground: "#d4dfeb",
+    dim_foreground: "#849bb4",
+
+    normal: (
+        black: "#0b2237",
+        red: "#d96d65",
+        green: "#96d2a2",
+        yellow: "#f1cc79",
+        blue: "#6fc3ff",
+        magenta: "#eea3c9",
+        cyan: "#afdee6",
+        white: "#b4bfca"
+    ),
+
+    bright: (
+        black: "#849bb4",
+        red: "#e59088",
+        green: "#aeedbb",
+        yellow: "#ffe5ad",
+        blue: "#aadaff",
+        magenta: "#ffc3e0",
+        cyan: "#b6f4ff",
+        white: "#d4dfeb"
+    ),
+
+    dim: (
+        black: "#0b2237",
+        red: "#d96d65",
+        green: "#96d2a2",
+        yellow: "#f1cc79",
+        blue: "#6fc3ff",
+        magenta: "#eea3c9",
+        cyan: "#afdee6",
+        white: "#b4bfca"
+    ),
+)

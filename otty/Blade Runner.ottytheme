@@ -1,0 +1,17 @@
+[meta]
+name = "Blade Runner"
+mode = "dark"
+
+[terminal]
+foreground = "#e8eef5"
+background = "#141a28"
+palette = [
+    "#3b4658", "#f2245c", "#34ba9a", "#ffd088",
+    "#3878d0", "#ff2870", "#1db6bd", "#e8eef5",
+    "#606870", "#ff876d", "#72e7cc", "#fef998",
+    "#62c8ff", "#ff83a8", "#84f9fc", "#ffffff",
+]
+cursor = "#ff2870"
+cursor-text = "#141a28"
+selection-background = "#1858a8"
+selection-foreground = "#e8eef5"

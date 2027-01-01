@@ -1,0 +1,43 @@
+!
+! Vercel
+!
+*.foreground:  #ededed
+*.background:  #000000
+*.cursorColor: #ededed
+!
+! Black
+*.color0:      #1a1a1a
+*.color8:      #8f8f8f
+!
+! Red
+*.color1:      #e5484d
+*.color9:      #fe7573
+!
+! Green
+*.color2:      #63c174
+*.color10:     #83e293
+!
+! Yellow
+*.color3:      #f1a10d
+*.color11:     #ffc983
+!
+! Blue
+*.color4:      #52a9ff
+*.color12:     #97c9fe
+!
+! Magenta
+*.color5:      #bf7af0
+*.color13:     #d7a4ff
+!
+! Cyan
+*.color6:      #0ac5b3
+*.color14:     #4be6d3
+!
+! White
+*.color7:      #a0a0a0
+*.color15:     #ffffff
+!
+! Bold, Italic, Underline
+*.colorBD:     #ededed
+!*.colorIT:
+!*.colorUL:

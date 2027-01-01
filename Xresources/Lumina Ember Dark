@@ -1,0 +1,43 @@
+!
+! Lumina Ember Dark
+!
+*.foreground:  #e4ddd0
+*.background:  #171511
+*.cursorColor: #e4ddd0
+!
+! Black
+*.color0:      #1c1a15
+*.color8:      #8e8577
+!
+! Red
+*.color1:      #cb7870
+*.color9:      #da9890
+!
+! Green
+*.color2:      #a9cc97
+*.color10:     #c5e5b5
+!
+! Yellow
+*.color3:      #e5cc88
+*.color11:     #ffe6a2
+!
+! Blue
+*.color4:      #94bedc
+*.color12:     #b0d7f4
+!
+! Magenta
+*.color5:      #d7a2c6
+*.color13:     #f0bcdf
+!
+! Cyan
+*.color6:      #91c7cd
+*.color14:     #aae1e7
+!
+! White
+*.color7:      #c4bdb0
+*.color15:     #e4ddd0
+!
+! Bold, Italic, Underline
+*.colorBD:     #e4ddd0
+!*.colorIT:
+!*.colorUL:

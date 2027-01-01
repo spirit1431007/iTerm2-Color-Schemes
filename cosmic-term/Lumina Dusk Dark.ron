@@ -1,0 +1,41 @@
+(
+    name: "Lumina Dusk Dark",
+    foreground: "#e0dcea",
+    background: "#1a1825",
+    cursor: "#e0dcea",
+    bright_foreground: "#e0dcea",
+    dim_foreground: "#8a8499",
+
+    normal: (
+        black: "#1f1c2b",
+        red: "#d0746c",
+        green: "#a0d1a9",
+        yellow: "#efcb7b",
+        blue: "#9bbef2",
+        magenta: "#e1b0dc",
+        cyan: "#90cfd7",
+        white: "#c0bcc9"
+    ),
+
+    bright: (
+        black: "#8a8499",
+        red: "#de958d",
+        green: "#b9ecc2",
+        yellow: "#ffe5ad",
+        blue: "#bdd8ff",
+        magenta: "#fcc9f7",
+        cyan: "#a9e9f2",
+        white: "#e0dcea"
+    ),
+
+    dim: (
+        black: "#1f1c2b",
+        red: "#d0746c",
+        green: "#a0d1a9",
+        yellow: "#efcb7b",
+        blue: "#9bbef2",
+        magenta: "#e1b0dc",
+        cyan: "#90cfd7",
+        white: "#c0bcc9"
+    ),
+)

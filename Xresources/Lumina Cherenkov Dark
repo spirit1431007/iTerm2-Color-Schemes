@@ -1,0 +1,43 @@
+!
+! Lumina Cherenkov Dark
+!
+*.foreground:  #d7e7f5
+*.background:  #021129
+*.cursorColor: #d7e7f5
+!
+! Black
+*.color0:      #031530
+*.color8:      #738fad
+!
+! Red
+*.color1:      #db6c64
+*.color9:      #e79088
+!
+! Green
+*.color2:      #9ad8a6
+*.color10:     #b2f3bf
+!
+! Yellow
+*.color3:      #ead293
+*.color11:     #ffe6a4
+!
+! Blue
+*.color4:      #4ca1ff
+*.color12:     #90bbee
+!
+! Magenta
+*.color5:      #ecafe6
+*.color13:     #ffcefa
+!
+! Cyan
+*.color6:      #8fe7fd
+*.color14:     #bff2ff
+!
+! White
+*.color7:      #b7c6d4
+*.color15:     #d7e7f5
+!
+! Bold, Italic, Underline
+*.colorBD:     #d7e7f5
+!*.colorIT:
+!*.colorUL:

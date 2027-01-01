@@ -1,0 +1,43 @@
+!
+! Lumina Aurora Light
+!
+*.foreground:  #163236
+*.background:  #f2faf9
+*.cursorColor: #163236
+!
+! Black
+*.color0:      #163236
+*.color8:      #556f71
+!
+! Red
+*.color1:      #942a28
+*.color9:      #6d2926
+!
+! Green
+*.color2:      #026d43
+*.color10:     #005734
+!
+! Yellow
+*.color3:      #9f6116
+*.color11:     #864e01
+!
+! Blue
+*.color4:      #425b7a
+*.color12:     #17467d
+!
+! Magenta
+*.color5:      #894c84
+*.color13:     #733a6e
+!
+! Cyan
+*.color6:      #007386
+*.color14:     #005d6d
+!
+! White
+*.color7:      #59767b
+*.color15:     #77959a
+!
+! Bold, Italic, Underline
+*.colorBD:     #163236
+!*.colorIT:
+!*.colorUL:

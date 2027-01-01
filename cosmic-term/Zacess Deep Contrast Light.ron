@@ -1,0 +1,41 @@
+(
+    name: "Zacess Deep Contrast Light",
+    foreground: "#000000",
+    background: "#ffffff",
+    cursor: "#000000",
+    bright_foreground: "#000000",
+    dim_foreground: "#404040",
+
+    normal: (
+        black: "#000000",
+        red: "#960101",
+        green: "#005519",
+        yellow: "#6d3d00",
+        blue: "#0030cf",
+        magenta: "#840284",
+        cyan: "#025058",
+        white: "#595959"
+    ),
+
+    bright: (
+        black: "#404040",
+        red: "#a13102",
+        green: "#04653a",
+        yellow: "#6b5503",
+        blue: "#0d00ff",
+        magenta: "#a90276",
+        cyan: "#015b94",
+        white: "#000000"
+    ),
+
+    dim: (
+        black: "#000000",
+        red: "#960101",
+        green: "#005519",
+        yellow: "#6d3d00",
+        blue: "#0030cf",
+        magenta: "#840284",
+        cyan: "#025058",
+        white: "#595959"
+    ),
+)

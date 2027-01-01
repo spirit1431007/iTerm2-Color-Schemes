@@ -1,0 +1,12 @@
+# Lumina Rayleigh Dark
+[colors]
+foreground = "#d4dfeb"
+background = "#091d30"
+cursor_bg = "#d4dfeb"
+cursor_border = "#d4dfeb"
+cursor_fg = "#091d30"
+selection_bg = "#204360"
+selection_fg = "#d4dfeb"
+
+ansi = ["#0b2237","#d96d65","#96d2a2","#f1cc79","#6fc3ff","#eea3c9","#afdee6","#b4bfca"]
+brights = ["#849bb4","#e59088","#aeedbb","#ffe5ad","#aadaff","#ffc3e0","#b6f4ff","#d4dfeb"]

@@ -1,0 +1,43 @@
+!
+! Lumina Parchment Light
+!
+*.foreground:  #352516
+*.background:  #f9efda
+*.cursorColor: #352516
+!
+! Black
+*.color0:      #352516
+*.color8:      #706251
+!
+! Red
+*.color1:      #912918
+*.color9:      #6b281c
+!
+! Green
+*.color2:      #2d7341
+*.color10:     #195e2f
+!
+! Yellow
+*.color3:      #654935
+*.color11:     #5f2f00
+!
+! Blue
+*.color4:      #2e5fb0
+*.color12:     #284d8a
+!
+! Magenta
+*.color5:      #87418e
+*.color13:     #6b3770
+!
+! Cyan
+*.color6:      #006e81
+*.color14:     #005868
+!
+! White
+*.color7:      #7b6858
+*.color15:     #9b8776
+!
+! Bold, Italic, Underline
+*.colorBD:     #352516
+!*.colorIT:
+!*.colorUL:

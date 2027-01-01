@@ -1,0 +1,41 @@
+(
+    name: "Lumina Lagoon Dark",
+    foreground: "#d7e6e7",
+    background: "#042930",
+    cursor: "#d7e6e7",
+    bright_foreground: "#d7e6e7",
+    dim_foreground: "#7d9ba2",
+
+    normal: (
+        black: "#042e36",
+        red: "#d3726a",
+        green: "#9fd4a9",
+        yellow: "#e7cf94",
+        blue: "#8ec3f9",
+        magenta: "#e5b0df",
+        cyan: "#5ad3d6",
+        white: "#b7c5c6"
+    ),
+
+    bright: (
+        black: "#7d9ba2",
+        red: "#e0938c",
+        green: "#b8efc2",
+        yellow: "#ffe6a7",
+        blue: "#badcff",
+        magenta: "#ffcaf9",
+        cyan: "#9fe6e8",
+        white: "#d7e6e7"
+    ),
+
+    dim: (
+        black: "#042e36",
+        red: "#d3726a",
+        green: "#9fd4a9",
+        yellow: "#e7cf94",
+        blue: "#8ec3f9",
+        magenta: "#e5b0df",
+        cyan: "#5ad3d6",
+        white: "#b7c5c6"
+    ),
+)

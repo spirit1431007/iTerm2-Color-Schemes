@@ -1,0 +1,33 @@
+# Colors (Vercel)
+
+[colors.bright]
+black = '#8f8f8f'
+blue = '#97c9fe'
+cyan = '#4be6d3'
+green = '#83e293'
+magenta = '#d7a4ff'
+red = '#fe7573'
+white = '#ffffff'
+yellow = '#ffc983'
+
+[colors.cursor]
+cursor = '#ededed'
+text = '#000000'
+
+[colors.normal]
+black = '#1a1a1a'
+blue = '#52a9ff'
+cyan = '#0ac5b3'
+green = '#63c174'
+magenta = '#bf7af0'
+red = '#e5484d'
+white = '#a0a0a0'
+yellow = '#f1a10d'
+
+[colors.primary]
+background = '#000000'
+foreground = '#ededed'
+
+[colors.selection]
+background = '#2e2e2e'
+text = '#ededed'

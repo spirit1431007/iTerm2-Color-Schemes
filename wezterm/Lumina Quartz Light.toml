@@ -1,0 +1,12 @@
+# Lumina Quartz Light
+[colors]
+foreground = "#30353b"
+background = "#f5f7fa"
+cursor_bg = "#30353b"
+cursor_border = "#30353b"
+cursor_fg = "#f5f7fa"
+selection_bg = "#bbbec1"
+selection_fg = "#30353b"
+
+ansi = ["#30353b","#7d2b28","#217550","#9a642c","#446894","#82527e","#007092","#6b7177"]
+brights = ["#656b72","#5a2522","#215e41","#82511c","#31547e","#6c3f69","#115a74","#8a9097"]

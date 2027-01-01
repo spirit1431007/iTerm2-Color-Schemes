@@ -1,0 +1,23 @@
+{
+  "name": "Atom One Light",
+  "black": "#000000",
+  "red": "#de3e35",
+  "green": "#3f953a",
+  "yellow": "#d2b67c",
+  "blue": "#2f5af3",
+  "purple": "#950095",
+  "cyan": "#0184bc",
+  "white": "#bbbbbb",
+  "brightBlack": "#000000",
+  "brightRed": "#de3e35",
+  "brightGreen": "#3f953a",
+  "brightYellow": "#d2b67c",
+  "brightBlue": "#2f5af3",
+  "brightPurple": "#a00095",
+  "brightCyan": "#0184bc",
+  "brightWhite": "#ffffff",
+  "background": "#fafafa",
+  "foreground": "#383a42",
+  "cursorColor": "#526fff",
+  "selectionBackground": "#d0dffc"
+}

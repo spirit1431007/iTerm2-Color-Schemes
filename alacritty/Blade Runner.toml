@@ -1,0 +1,33 @@
+# Colors (Blade Runner)
+
+[colors.bright]
+black = '#606870'
+blue = '#62c8ff'
+cyan = '#84f9fc'
+green = '#72e7cc'
+magenta = '#ff83a8'
+red = '#ff876d'
+white = '#ffffff'
+yellow = '#fef998'
+
+[colors.cursor]
+cursor = '#ff2870'
+text = '#141a28'
+
+[colors.normal]
+black = '#3b4658'
+blue = '#3878d0'
+cyan = '#1db6bd'
+green = '#34ba9a'
+magenta = '#ff2870'
+red = '#f2245c'
+white = '#e8eef5'
+yellow = '#ffd088'
+
+[colors.primary]
+background = '#141a28'
+foreground = '#e8eef5'
+
+[colors.selection]
+background = '#1858a8'
+text = '#e8eef5'

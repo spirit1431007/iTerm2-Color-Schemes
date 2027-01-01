@@ -1,0 +1,12 @@
+# Zacess High Contrast Light
+[colors]
+foreground = "#000000"
+background = "#ffffff"
+cursor_bg = "#000000"
+cursor_border = "#000000"
+cursor_fg = "#ffffff"
+selection_bg = "#015f5e"
+selection_fg = "#ffffff"
+
+ansi = ["#000000","#960101","#015518","#634200","#0142a4","#84007e","#035251","#3d3d3d"]
+brights = ["#333333","#b30201","#00661a","#775001","#0153b7","#9f0398","#036262","#000000"]

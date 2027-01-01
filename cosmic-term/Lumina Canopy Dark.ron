@@ -1,0 +1,41 @@
+(
+    name: "Lumina Canopy Dark",
+    foreground: "#d8e3d6",
+    background: "#0c1b10",
+    cursor: "#d8e3d6",
+    bright_foreground: "#d8e3d6",
+    dim_foreground: "#7c917e",
+
+    normal: (
+        black: "#0f2014",
+        red: "#d57068",
+        green: "#99d0a4",
+        yellow: "#d1cca8",
+        blue: "#9acaf1",
+        magenta: "#e2acdd",
+        cyan: "#86cfd7",
+        white: "#b8c3b6"
+    ),
+
+    bright: (
+        black: "#7c917e",
+        red: "#e1928b",
+        green: "#b2ebbd",
+        yellow: "#f4e792",
+        blue: "#c0e3ff",
+        magenta: "#fdc5f8",
+        cyan: "#9fe9f1",
+        white: "#d8e3d6"
+    ),
+
+    dim: (
+        black: "#0f2014",
+        red: "#d57068",
+        green: "#99d0a4",
+        yellow: "#d1cca8",
+        blue: "#9acaf1",
+        magenta: "#e2acdd",
+        cyan: "#86cfd7",
+        white: "#b8c3b6"
+    ),
+)

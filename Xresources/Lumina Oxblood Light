@@ -1,0 +1,43 @@
+!
+! Lumina Oxblood Light
+!
+*.foreground:  #42222f
+*.background:  #fef2f4
+*.cursorColor: #42222f
+!
+! Black
+*.color0:      #42222f
+*.color8:      #7d5d68
+!
+! Red
+*.color1:      #9b2827
+*.color9:      #732926
+!
+! Green
+*.color2:      #237742
+*.color10:     #0f6131
+!
+! Yellow
+*.color3:      #a1600a
+*.color11:     #874e00
+!
+! Blue
+*.color4:      #3166a6
+*.color12:     #1c5290
+!
+! Magenta
+*.color5:      #82469d
+*.color13:     #683a7d
+!
+! Cyan
+*.color6:      #087380
+*.color14:     #005d68
+!
+! White
+*.color7:      #8a6472
+*.color15:     #ab8392
+!
+! Bold, Italic, Underline
+*.colorBD:     #42222f
+!*.colorIT:
+!*.colorUL:
